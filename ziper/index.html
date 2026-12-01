@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Achadinhos do Zíper</title>
+  <meta name="description" content="Cama, brinquedo e acessório pro seu bichinho pagando pouco. Links dos produtos do Instagram Achadinhos do Zíper.">
+  <meta name="theme-color" content="#0F123A">
+  <link rel="icon" href="img/mascote.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <img class="logo" src="img/mascote.png" alt="Mascote do Zíper, um maltês branco de colete laranja com bolinha e ossinho" width="112" height="127">
+      <div class="identidade">
+        <h1>Achadinhos do Zíper</h1>
+        <p class="subtitulo">Achadinhos pet que o Zíper aprova</p>
+        <p class="handle"><a href="https://www.instagram.com/achadinhosziper/" target="_blank" rel="noopener noreferrer">@achadinhosziper</a></p>
+      </div>
+    </header>
+    <div class="faixa" aria-hidden="true"></div>
+    <main class="conteudo">
+      <label class="busca" for="busca">
+        <span class="busca-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21 21l-4.35-4.35M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <input id="busca" type="search" placeholder="Buscar produto ou código" autocomplete="off">
+      </label>
+      <p class="contagem" id="contagem">Em breve</p>
+      <div class="embreve" id="embreve">
+        <p>Os primeiros achados pet chegam em breve.</p>
+        <p>Cama, brinquedo e acessório pro seu bichinho pagando pouco.</p>
+      </div>
+      <section class="lista" id="lista" aria-label="Espaço para produtos publicados">
+        <article class="card esqueleto" aria-hidden="true">
+          <div class="card-foto-wrap">
+            <div class="card-foto-placeholder"></div>
+            <span class="card-codigo card-codigo-ph">Z00</span>
+          </div>
+          <div class="card-info">
+            <span class="ph-linha ph-nome"></span>
+            <span class="ph-linha ph-nome curta"></span>
+            <span class="ph-linha ph-preco"></span>
+            <span class="btn btn-disabled">Ver na Shopee <span class="btn-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span></span>
+          </div>
+        </article>
+        <article class="card esqueleto" aria-hidden="true">
+          <div class="card-foto-wrap">
+            <div class="card-foto-placeholder"></div>
+            <span class="card-codigo card-codigo-ph">Z00</span>
+          </div>
+          <div class="card-info">
+            <span class="ph-linha ph-nome"></span>
+            <span class="ph-linha ph-nome curta"></span>
+            <span class="ph-linha ph-preco"></span>
+            <span class="btn btn-disabled">Ver na Shopee <span class="btn-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span></span>
+          </div>
+        </article>
+        <article class="card esqueleto" aria-hidden="true">
+          <div class="card-foto-wrap">
+            <div class="card-foto-placeholder"></div>
+            <span class="card-codigo card-codigo-ph">Z00</span>
+          </div>
+          <div class="card-info">
+            <span class="ph-linha ph-nome"></span>
+            <span class="ph-linha ph-nome curta"></span>
+            <span class="ph-linha ph-preco"></span>
+            <span class="btn btn-disabled">Ver na Shopee <span class="btn-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span></span>
+          </div>
+        </article>
+      </section>
+      <p class="vazio" id="vazio" hidden>Nenhum produto encontrado com esse termo.</p>
+      <footer class="rodape">
+        <p>Link de afiliado. Posso receber comissão pelas compras feitas por ele, sem custo extra pra você.</p>
+        <p>Publicidade</p>
+      </footer>
+    </main>
+  </div>
+  <script>
+    (function () {
+      var input = document.getElementById("busca");
+      var cards = Array.prototype.slice.call(document.querySelectorAll(".card:not(.esqueleto)"));
+      var esqueletos = Array.prototype.slice.call(document.querySelectorAll(".card.esqueleto"));
+      var contagem = document.getElementById("contagem");
+      var vazio = document.getElementById("vazio");
+      var embreve = document.getElementById("embreve");
+      var total = cards.length;
+      function atualizar() {
+        var termo = (input.value || "").trim().toLowerCase();
+        var visiveis = 0;
+        cards.forEach(function (card) {
+          var nome = card.getAttribute("data-nome") || "";
+          var codigo = card.getAttribute("data-codigo") || "";
+          var ok = !termo || nome.indexOf(termo) !== -1 || codigo.indexOf(termo) !== -1;
+          card.hidden = !ok;
+          if (ok) visiveis += 1;
+        });
+        if (total === 0 && !termo) {
+          contagem.textContent = "Em breve";
+          if (embreve) embreve.hidden = false;
+          esqueletos.forEach(function (c) { c.hidden = false; });
+          vazio.hidden = true;
+          return;
+        }
+        if (embreve) embreve.hidden = true;
+        esqueletos.forEach(function (c) { c.hidden = true; });
+        if (!termo) {
+          contagem.textContent = total + " produtos publicados";
+        } else if (visiveis === 1) {
+          contagem.textContent = "1 produto encontrado";
+        } else {
+          contagem.textContent = visiveis + " produtos encontrados";
+        }
+        vazio.hidden = visiveis !== 0;
+      }
+      input.addEventListener("input", atualizar);
+    })();
+  </script>
+</body>
+</html>
