@@ -1,0 +1,340 @@
+/* Mesmo modelo da pagina Ziper/Castor/Pinguim v3, cores tiradas da logo da Coruja.
+   Mascote com fundo branco em circulo, como foto de perfil. */
+:root {
+  --color-navy: #634135;
+  --color-destaque: #C76658;
+  --color-oliva: #797254;
+  --color-cinza: #7B8590;
+  --color-claro: #F6F1EB;
+  --color-branco: #FFFFFF;
+  --color-linha: #E8E0D6;
+  --color-foto: #EDE6DC;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-28: 28px;
+  --space-32: 32px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-pill: 999px;
+  --shadow-card: 0 4px 16px rgba(99, 65, 53, 0.08);
+  --font: "Montserrat", "Liberation Sans", "Segoe UI", sans-serif;
+  --page-width: 390px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-claro);
+  color: var(--color-navy);
+  font-family: var(--font);
+}
+
+body { min-height: 100vh; }
+
+.page {
+  width: 100%;
+  max-width: var(--page-width);
+  margin: 0 auto;
+  background: var(--color-claro);
+  min-height: 100vh;
+}
+
+.header {
+  background: var(--color-navy);
+  color: var(--color-branco);
+  text-align: center;
+  padding: var(--space-32) var(--space-24) var(--space-28);
+}
+
+.logo-wrap {
+  display: block;
+  width: 180px;
+  height: 180px;
+  margin: 0 auto var(--space-16);
+  background: #FFFFFF;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 0 0 3px #FFFFFF;
+}
+
+.logo {
+  display: block;
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  background: #FFFFFF;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.identidade h1 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 26px;
+  font-weight: 700;
+  color: var(--color-branco);
+}
+
+.identidade h1.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.subtitulo {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400;
+  color: var(--color-claro);
+}
+
+.handle {
+  margin: 6px 0 0;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+}
+
+.handle a {
+  color: var(--color-destaque);
+  text-decoration: none;
+}
+
+.handle a:hover,
+.handle a:focus-visible {
+  text-decoration: underline;
+}
+
+.faixa {
+  height: 4px;
+  background: var(--color-destaque);
+}
+
+.conteudo {
+  padding: var(--space-20) var(--space-16) var(--space-28);
+}
+
+.busca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--color-branco);
+  border: 1px solid var(--color-linha);
+  border-radius: var(--radius-pill);
+  padding: var(--space-12) var(--space-16);
+}
+
+.busca-icon {
+  display: flex;
+  color: var(--color-cinza);
+  flex: 0 0 auto;
+}
+
+.busca input {
+  flex: 1;
+  border: 0;
+  outline: none;
+  background: transparent;
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 400;
+  color: var(--color-navy);
+  min-width: 0;
+}
+
+.busca input::placeholder { color: var(--color-cinza); }
+
+.contagem {
+  margin: var(--space-16) 0 0;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  color: var(--color-cinza);
+}
+
+.embreve {
+  margin-top: var(--space-16);
+  background: var(--color-branco);
+  border: 1px solid var(--color-linha);
+  border-radius: var(--radius-16);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-20) var(--space-16);
+  text-align: center;
+}
+
+.embreve p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--color-navy);
+}
+
+.embreve p + p {
+  margin-top: 8px;
+  font-weight: 400;
+  color: var(--color-cinza);
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  margin-top: var(--space-16);
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  background: var(--color-branco);
+  border: 1px solid var(--color-linha);
+  border-radius: var(--radius-16);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-12);
+}
+
+.card-foto-wrap {
+  position: relative;
+  flex: 0 0 88px;
+  width: 88px;
+  height: 88px;
+}
+
+.card-foto-placeholder {
+  width: 88px;
+  height: 88px;
+  border-radius: var(--radius-12);
+  background: linear-gradient(90deg, #EDE6DC 0%, #F6F1EB 50%, #EDE6DC 100%);
+  background-size: 200% 100%;
+}
+
+.card-codigo {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  z-index: 1;
+  background: var(--color-navy);
+  color: var(--color-branco);
+  font-size: 9px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 3px 5px;
+  border-radius: 4px;
+}
+
+.card-codigo-ph {
+  background: #C5CDD6;
+  color: transparent;
+  min-width: 28px;
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+  flex: 1;
+}
+
+.ph-linha {
+  display: block;
+  height: 12px;
+  border-radius: 6px;
+  background: #E0E5EA;
+}
+
+.ph-nome { width: 100%; height: 14px; }
+.ph-nome.curta { width: 62%; height: 14px; }
+.ph-preco { width: 72px; height: 16px; margin-top: 2px; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--color-destaque);
+  color: var(--color-branco);
+  text-decoration: none;
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: var(--radius-pill);
+  border: 0;
+  font-family: var(--font);
+}
+
+.btn-disabled {
+  background: #C5CDD6;
+  color: #FFFFFF;
+  pointer-events: none;
+  cursor: default;
+}
+
+.btn:focus-visible,
+.busca input:focus-visible,
+.handle a:focus-visible {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 2px;
+}
+
+.btn-icon { display: flex; }
+
+.vazio {
+  margin: var(--space-16) 0 0;
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--color-cinza);
+  text-align: center;
+}
+
+.rodape {
+  margin-top: var(--space-16);
+  padding-top: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.rodape p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 400;
+  color: var(--color-cinza);
+}
+
+.rodape p:last-child { text-align: center; }
+
+@media (min-width: 480px) {
+  body { background: #EDE6DC; }
+  .page { box-shadow: 0 0 0 1px var(--color-linha); }
+}
