@@ -122,13 +122,13 @@ h2{font-size:clamp(26px,4.4vw,38px);max-width:22ch}
 .plano .desc{color:var(--muted);font-size:15px}
 .plano ul{list-style:none;margin:24px 0 30px;display:grid;gap:12px;flex:1}
 .plano li{position:relative;padding-left:30px;font-size:16px}
-.plano li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:var(--violeta) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.plano li::before{content:"\2713";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:var(--ouro);color:#00041F;;font-size:12px;font-weight:800;line-height:18px;text-align:center}
 .plano.destaque{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-escuro) 100%);border-color:var(--ouro);box-shadow:0 30px 60px rgba(0,9,72,.3);color:#fff}
 .plano.destaque h3,.plano.destaque .valor{color:#fff}
 .plano .valor.orc{font-size:clamp(26px,5vw,34px)}
 .plano.destaque .tipo{color:var(--ouro)}
 .plano.destaque .desc{color:#c9cbe4}
-.plano.destaque li::before{background-color:var(--ouro);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='%2300041F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.plano.destaque li::before{background-color:var(--ouro)}
 .selo{position:absolute;top:-14px;right:24px;background:var(--ouro);color:var(--navy-escuro);font-family:var(--titulo);font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:7px 16px;border-radius:999px}
 .pagto{margin-top:34px;display:grid;gap:12px;padding:24px 26px;background:#fff;border:1px solid var(--linha);border-radius:20px}
 .pagto p{display:flex;gap:12px;align-items:flex-start;font-size:16px}
@@ -220,6 +220,73 @@ footer li{list-style:none;margin:6px 0}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* ===== tema azul-marinho ===== */
+:root{--card:rgba(255,255,255,.045);--card-b:rgba(255,255,255,.12);--txt:#e8e9f6;--mut:#c3c6e0;--azl:#8f8bff}
+body{background:#00041F;color:var(--txt);padding-bottom:84px}
+h1,h2,h3,h4{color:#fff}
+a{color:var(--ouro)}
+.btn-ouro,.btn-ouro:hover{color:#00041F}
+.btn-ghost,.btn-linha{color:#fff}
+.btn-linha{border-color:rgba(255,255,255,.45)}
+.btn-linha:hover{background:var(--ouro);border-color:var(--ouro);color:#00041F}
+.eyebrow{color:var(--ouro)}
+.sec-intro{color:var(--mut)}
+section{position:relative;overflow:hidden}
+section>.wrap{position:relative;z-index:1}
+.flow{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:block}
+.flow-soft{opacity:.55}
+.topo{background:rgba(0,9,72,.92);position:sticky;top:0;backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+.hero{background:radial-gradient(900px 520px at 85% 15%,rgba(64,2,255,.38),transparent 60%),linear-gradient(180deg,#000948 0%,#00041F 100%)}
+.hero .lead{color:#e3e4f4}
+.hero .nota{color:var(--mut)}
+.manifesto{background:#00041F}
+.numeros{background:#000633}
+.num,.sint,.entrega,.plano,.pagto,.trajeto article,details{background:var(--card);border:1px solid var(--card-b);color:var(--txt)}
+.num:hover,.sint:hover,.entrega:hover,.plano:hover{background:rgba(255,255,255,.075);border-color:rgba(251,195,88,.55);box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.num strong{color:var(--ouro)}
+.num span,.sint p,.entrega p,.plano .desc,.sobre p,details p,.trajeto p{color:var(--mut)}
+.sint .ico,.entrega .ico{background:rgba(251,195,88,.12);border:1px solid rgba(251,195,88,.4)}
+.entrega .ico svg{stroke:var(--ouro)}
+#sintomas{background:#00041F}
+#entregas{background:#000633}
+.como{background-color:#000948;background-image:radial-gradient(700px 400px at 0% 0%,rgba(64,2,255,.35),transparent 60%)}
+#ia{background-color:#000633}
+.fora{background:rgba(251,195,88,.08);color:var(--txt)}
+.fora strong{color:var(--ouro)}
+.precos{background:#00041F}
+.plano .tipo{color:var(--ouro)}
+.plano h3,.plano .valor{color:#fff}
+.plano li{color:var(--txt)}
+.plano li::before{background-color:var(--ouro)}
+.plano.destaque{background:linear-gradient(160deg,rgba(64,2,255,.28),rgba(0,9,72,.9));border-color:var(--ouro);box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.pagto svg{stroke:var(--ouro)}
+.sobre{background:#000633}
+.sobre .foto img{box-shadow:0 26px 50px rgba(0,0,0,.5)}
+.chips li{background:var(--card);border:1px solid var(--card-b);color:#fff}
+.trajeto .per{color:var(--ouro)}
+.trajeto h4{color:#fff}
+.honesto{background:rgba(64,2,255,.25);border:1px solid rgba(143,139,255,.4)}
+.faq{background:#00041F}
+summary{color:#fff}
+summary::after{border-color:var(--ouro)}
+details[open]{border-color:var(--ouro);box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.final{background:radial-gradient(700px 360px at 80% 0%,rgba(64,2,255,.5),transparent 60%),linear-gradient(135deg,#000948,#00041F)}
+footer{background:#00020F;border-top:1px solid rgba(255,255,255,.08)}
+.sticky-wa{position:fixed}
+@media (min-width:900px){body{padding-bottom:0}}
+.sobre p.eyebrow{color:var(--ouro)}
+.eq{background:#000948}
+.plano:not(.destaque),.pagto,.entrega,details{background:rgba(8,12,52,.94)}
+.plano.destaque{background:linear-gradient(160deg,#16009a,#000948)}
+.como .flow,.final .flow{opacity:.75}
+.nav-logo,.nav-logo span{color:#fff}
+.nav-logo span{text-transform:uppercase;letter-spacing:.08em}
+.hero-grid{grid-template-columns:1fr}
+.hero h1{max-width:16ch;font-size:clamp(38px,7vw,72px)}
+.hero .lead{max-width:50ch}
+@media (min-width:900px){.hero-grid{min-height:520px;align-content:center;padding-top:24px}.hero .wrap{padding-left:16px}}
+.nav-logo span{font-family:Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:.06em}
 </style>
 </head>
 <body>
@@ -232,7 +299,7 @@ footer li{list-style:none;margin:6px 0}
 </div>
 
 <main>
-<section class="hero" id="inicio" style="padding-bottom:0">
+<section class="hero" id="inicio" style="padding-bottom:0"><canvas class="flow" aria-hidden="true"></canvas>
   <div class="wrap hero-grid" style="padding-bottom:88px">
     <div>
       <p class="tagline anim">Physis, a evolução natural do negócio.</p>
@@ -247,13 +314,11 @@ footer li{list-style:none;margin:6px 0}
         <a class="btn btn-ghost" href="#precos">Ver formatos</a>
       </div>
     </div>
-    <div class="foto-bloco anim d2">
-      <img src="assets/daniel.jpg" alt="Daniel Reis de Aguiar, fundador da Physis" width="479" height="604">
-    </div>
+    
   </div>
 </section>
 
-<section class="manifesto" aria-label="Manifesto">
+<section class="manifesto" aria-label="Manifesto"><canvas class="flow" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="fio"></div>
     <p>A simplicidade é a sofisticação máxima.</p>
@@ -291,7 +356,7 @@ footer li{list-style:none;margin:6px 0}
   </div>
 </section>
 
-<section class="como" id="como-funciona">
+<section class="como" id="como-funciona"><canvas class="flow" aria-hidden="true"></canvas>
   <div class="wrap">
     <p class="eyebrow ouro">Como funciona</p>
     <h2>O método Kaizen da Physis, em passos curtos.</h2>
@@ -322,7 +387,7 @@ footer li{list-style:none;margin:6px 0}
   </div>
 </section>
 
-<section class="precos" id="precos">
+<section class="precos" id="precos"><canvas class="flow flow-soft" aria-hidden="true"></canvas>
   <div class="wrap">
     <p class="eyebrow">Formatos</p>
     <h2>Solicite um orçamento.</h2>
@@ -389,7 +454,7 @@ footer li{list-style:none;margin:6px 0}
   </div>
 </section>
 
-<section class="como" id="ia">
+<section class="como" id="ia"><canvas class="flow" aria-hidden="true"></canvas>
   <div class="wrap">
     <p class="eyebrow" style="color:var(--ouro)">Depois do diagnóstico</p>
     <h2 style="color:#fff">Automação com IA no lugar certo.</h2>
@@ -431,7 +496,7 @@ footer li{list-style:none;margin:6px 0}
   </div>
 </section>
 
-<section class="faq" id="faq">
+<section class="faq" id="faq"><canvas class="flow flow-soft" aria-hidden="true"></canvas>
   <div class="wrap">
     <p class="eyebrow">Perguntas frequentes</p>
     <h2>Dúvidas comuns.</h2>
@@ -448,7 +513,7 @@ footer li{list-style:none;margin:6px 0}
   </div>
 </section>
 
-<section class="final">
+<section class="final"><canvas class="flow" aria-hidden="true"></canvas>
   <div class="wrap">
     <h2>Vamos descobrir por onde começar?</h2>
     <p>Conte em poucas linhas qual processo incomoda. Daniel responde pelo WhatsApp e explica como funciona.</p>
@@ -489,5 +554,182 @@ footer li{list-style:none;margin:6px 0}
     Falar no WhatsApp
   </a>
 </div>
+
+<script>
+(function(){
+function rng(seed) { return () => ((seed = (seed * 16807) % 2147483647) / 2147483647); }
+function initFlow(canvas) {
+    const ctx = canvas.getContext('2d');
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let W = 0, H = 0, dpr = 1, nodes = [], edges = [], dots = [];
+    let raf = 0, last = 0, visible = true, running = false;
+    function build() {
+        const r = canvas.getBoundingClientRect();
+        W = Math.max(1, r.width);
+        H = Math.max(1, r.height);
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.round(W * dpr);
+        canvas.height = Math.round(H * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const rand = rng(42 + Math.round(H));
+        const lanes = Math.max(2, Math.round(H / 170));
+        const step = Math.min(250, Math.max(150, W / 4.5));
+        const cols = Math.ceil(W / step) + 1;
+        const grid = [];
+        nodes = [];
+        edges = [];
+        for (let i = 0; i < lanes; i++) {
+            grid.push([]);
+            for (let j = 0; j < cols; j++) {
+                const n = { x: 30 + j * step + (i % 2) * step * 0.4, y: ((i + 0.5) * H) / lanes + (rand() - 0.5) * 24, kind: rand() < 0.3 ? 1 : 0, flash: 0, out: [] };
+                grid[i].push(n);
+                nodes.push(n);
+            }
+        }
+        const hw = (n) => (n.kind ? 30 : 46);
+        const mk = (a, b, elbow) => {
+            const x1 = a.x + hw(a), y1 = a.y, x2 = b.x - hw(b), y2 = b.y;
+            const mx = (x1 + x2) / 2;
+            const pts = elbow ? [[x1, y1], [mx, y1], [mx, y2], [x2, y2]] : [[x1, y1], [x2, y2]];
+            const cum = [0];
+            for (let k = 1; k < pts.length; k++)
+                cum.push(cum[k - 1] + Math.hypot(pts[k][0] - pts[k - 1][0], pts[k][1] - pts[k - 1][1]));
+            const e = { pts, cum, len: cum[cum.length - 1], to: b };
+            a.out.push(e);
+            edges.push(e);
+        };
+        for (let i = 0; i < lanes; i++)
+            for (let j = 0; j < cols - 1; j++) {
+                mk(grid[i][j], grid[i][j + 1], Math.abs(grid[i][j].y - grid[i][j + 1].y) > 2 || grid[i][j].x > grid[i][j + 1].x);
+                if (i < lanes - 1 && rand() < 0.35)
+                    mk(grid[i][j], grid[i + 1][j + 1], true);
+            }
+        const count = Math.min(14, Math.max(4, Math.round((W * H) / 70000)));
+        dots = [];
+        for (let k = 0; k < count; k++)
+            dots.push(spawn(rand));
+    }
+    function spawn(rand = Math.random) {
+        const e = edges[Math.floor(rand() * edges.length)];
+        return { e, d: rand() * e.len, v: 55 + rand() * 40 };
+    }
+    function at(e, d) {
+        d = Math.max(0, Math.min(e.len, d));
+        for (let k = 1; k < e.pts.length; k++)
+            if (d <= e.cum[k] || k === e.pts.length - 1) {
+                const t = (d - e.cum[k - 1]) / ((e.cum[k] - e.cum[k - 1]) || 1);
+                return [e.pts[k - 1][0] + (e.pts[k][0] - e.pts[k - 1][0]) * t, e.pts[k - 1][1] + (e.pts[k][1] - e.pts[k - 1][1]) * t];
+            }
+        return e.pts[0];
+    }
+    function drawNode(n) {
+        const f = n.flash;
+        ctx.beginPath();
+        if (n.kind) {
+            ctx.moveTo(n.x, n.y - 24);
+            ctx.lineTo(n.x + 30, n.y);
+            ctx.lineTo(n.x, n.y + 24);
+            ctx.lineTo(n.x - 30, n.y);
+            ctx.closePath();
+        }
+        else
+            ctx.roundRect(n.x - 46, n.y - 22, 92, 44, 10);
+        ctx.fillStyle = `rgba(251,195,88,${0.16 * f})`;
+        ctx.fill();
+        ctx.strokeStyle = f > 0.02 ? `rgba(251,195,88,${0.22 + 0.7 * f})` : 'rgba(130,120,255,0.24)';
+        ctx.lineWidth = 1;
+        ctx.stroke();
+    }
+    function frame(t) {
+        const dt = Math.min(0.05, (t - last) / 1000 || 0.016);
+        last = t;
+        ctx.clearRect(0, 0, W, H);
+        ctx.lineWidth = 1;
+        ctx.strokeStyle = 'rgba(130,120,255,0.2)';
+        for (const e of edges) {
+            ctx.beginPath();
+            e.pts.forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])));
+            ctx.stroke();
+            const [x, y] = e.pts[e.pts.length - 1];
+            const [px, py] = e.pts[e.pts.length - 2];
+            const a = Math.atan2(y - py, x - px);
+            ctx.beginPath();
+            ctx.moveTo(x, y);
+            ctx.lineTo(x - 7 * Math.cos(a - 0.45), y - 7 * Math.sin(a - 0.45));
+            ctx.lineTo(x - 7 * Math.cos(a + 0.45), y - 7 * Math.sin(a + 0.45));
+            ctx.closePath();
+            ctx.fillStyle = 'rgba(130,120,255,0.3)';
+            ctx.fill();
+        }
+        for (const n of nodes) {
+            if (!reduce)
+                n.flash = Math.max(0, n.flash - dt * 1.1);
+            drawNode(n);
+        }
+        for (const dot of dots) {
+            if (!reduce) {
+                dot.d += dot.v * dt;
+                if (dot.d >= dot.e.len) {
+                    const to = dot.e.to;
+                    to.flash = 1;
+                    if (to.out.length) {
+                        dot.e = to.out[Math.floor(Math.random() * to.out.length)];
+                        dot.d = 0;
+                    }
+                    else {
+                        const s = spawn();
+                        dot.e = s.e;
+                        dot.d = 0;
+                    }
+                }
+            }
+            for (let k = 10; k >= 1; k--) {
+                const [x, y] = at(dot.e, dot.d - k * 4);
+                ctx.beginPath();
+                ctx.arc(x, y, 2.4 * (1 - k / 12), 0, 7);
+                ctx.fillStyle = `rgba(251,195,88,${0.5 * (1 - k / 11)})`;
+                ctx.fill();
+            }
+            const [x, y] = at(dot.e, dot.d);
+            const g = ctx.createRadialGradient(x, y, 0, x, y, 9);
+            g.addColorStop(0, 'rgba(251,195,88,0.5)');
+            g.addColorStop(1, 'rgba(251,195,88,0)');
+            ctx.fillStyle = g;
+            ctx.beginPath();
+            ctx.arc(x, y, 9, 0, 7);
+            ctx.fill();
+            ctx.fillStyle = '#FBC358';
+            ctx.beginPath();
+            ctx.arc(x, y, 2.6, 0, 7);
+            ctx.fill();
+        }
+        if (running)
+            raf = requestAnimationFrame(frame);
+    }
+    function start() { if (reduce || running || !visible)
+        return; running = true; last = performance.now(); raf = requestAnimationFrame(frame); }
+    function stop() { running = false; cancelAnimationFrame(raf); }
+    build();
+    if (reduce) {
+        for (let i = 0; i < 4; i++) {
+            const dd = dots[i];
+            if (dd)
+                dd.d = dd.e.len * 0.5;
+        }
+        frame(performance.now());
+    }
+    const io = new IntersectionObserver((en) => { visible = en[0].isIntersecting; visible ? start() : stop(); });
+    io.observe(canvas);
+    const ro = new ResizeObserver(() => { build(); if (reduce)
+        frame(performance.now()); });
+    ro.observe(canvas);
+    start();
+    return () => { stop(); io.disconnect(); ro.disconnect(); };
+}
+
+var cs=document.querySelectorAll("canvas.flow");for(var i=0;i<cs.length;i++){initFlow(cs[i]);}
+})();
+</script>
 </body>
 </html>
+
