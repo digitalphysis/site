@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-08T18:59:07-03:00",
+  "atualizado_em": "2026-12-09T06:17:12-03:00",
   "nicho": "castor",
-  "total_lotes_publicados": 17,
+  "total_lotes_publicados": 18,
   "lotes": [
     4,
     5,
@@ -19,11 +19,108 @@
     17,
     18,
     20,
-    21
+    21,
+    22
   ],
-  "total_itens_brutos": 117,
-  "total_unicos": 103,
+  "total_itens_brutos": 125,
+  "total_unicos": 109,
   "produtos": [
+    {
+      "lote_id": 22,
+      "publicado_em": "2026-12-09T06:17:09",
+      "item_id": "58260577667",
+      "nome": "Kit 12 Brocas Diamantadas 6-35mm Serra Copo Resistente Para Furar Mármore Vidro Pedra Granito Cerâmica Com Acessórios",
+      "preco": 69.98,
+      "link_afiliado": "https://s.shopee.com.br/30qC7BgwN8",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820m2-mokr1837gruuce",
+      "link_produto": "https://shopee.com.br/product/1457191648/58260577667",
+      "primeira_publicacao": "2026-12-09T06:17:09",
+      "codigo": "C104"
+    },
+    {
+      "lote_id": 22,
+      "publicado_em": "2026-12-09T06:17:09",
+      "item_id": "58251790411",
+      "nome": "Prateleira MDF Para Roteador Aparelho de TV Modem Video Game Fixada Na Parede Suporte Invisivel Suporta",
+      "preco": 34.49,
+      "link_afiliado": "https://s.shopee.com.br/7pvRs4P1Ot",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi3vnx294kxu77",
+      "link_produto": "https://shopee.com.br/product/1687728213/58251790411",
+      "primeira_publicacao": "2026-12-09T06:17:09",
+      "codigo": "C105"
+    },
+    {
+      "lote_id": 22,
+      "publicado_em": "2026-12-09T06:17:09",
+      "item_id": "58262704128",
+      "nome": "Aplicador de cola PU -Silicone - veda calha- Pistola - placas 3d",
+      "preco": 21.89,
+      "link_afiliado": "https://s.shopee.com.br/4LLZhdbrgZ",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820li-msn3dpi6kxdz6b",
+      "link_produto": "https://shopee.com.br/product/1683198256/58262704128",
+      "primeira_publicacao": "2026-12-09T06:17:09",
+      "codigo": "C106"
+    },
+    {
+      "lote_id": 22,
+      "publicado_em": "2026-12-09T06:17:09",
+      "item_id": "58251378277",
+      "nome": "Alicate TITANIUM Universal Multifuncional Diagonal Corta E Decapa Fio Eletricista Profissional",
+      "preco": 27.99,
+      "link_afiliado": "https://s.shopee.com.br/2gDLiZiYNA",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lv-mvxcok4q3zeq2e",
+      "link_produto": "https://shopee.com.br/product/1082756918/58251378277",
+      "primeira_publicacao": "2026-12-09T06:17:09",
+      "codigo": "C107"
+    },
+    {
+      "lote_id": 22,
+      "publicado_em": "2026-12-09T06:17:09",
+      "item_id": "52768536168",
+      "nome": "Parafusadeira e Furadeira a Bateria 12V 25Nm WF 12K3.2 com Maleta e Acessórios WAP",
+      "preco": 129.9,
+      "link_afiliado": "https://s.shopee.com.br/1qeEj2lNlK",
+      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-82582-mto6hokrg4xv56",
+      "link_produto": "https://shopee.com.br/product/939446263/52768536168",
+      "primeira_publicacao": "2026-11-29T22:01:38",
+      "codigo": "C001"
+    },
+    {
+      "lote_id": 22,
+      "publicado_em": "2026-12-09T06:17:09",
+      "item_id": "22892833180",
+      "nome": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
+      "preco": 28.99,
+      "link_afiliado": "https://s.shopee.com.br/5qANUOWdTi",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
+      "link_produto": "https://shopee.com.br/product/832036467/22892833180",
+      "primeira_publicacao": "2026-11-29T22:01:38",
+      "codigo": "C002"
+    },
+    {
+      "lote_id": 22,
+      "publicado_em": "2026-12-09T06:17:09",
+      "item_id": "23794155627",
+      "nome": "Extensão Filtro De Linha Segurança 5 Tomadas 4 Usb E Usb C  yaya.br",
+      "preco": 31.99,
+      "link_afiliado": "https://s.shopee.com.br/3qPJ6iia2N",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb8isqi5dng94a",
+      "link_produto": "https://shopee.com.br/product/430146238/23794155627",
+      "primeira_publicacao": "2026-12-09T06:17:09",
+      "codigo": "C108"
+    },
+    {
+      "lote_id": 22,
+      "publicado_em": "2026-12-09T06:17:09",
+      "item_id": "23893519387",
+      "nome": "Electro Nest Lanterna Recarregável USB Portátil LED Luz Forte Com Resistente A Água Super Brilhante HW04",
+      "preco": 19.99,
+      "link_afiliado": "https://s.shopee.com.br/1CaXfwlGn",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-mas4puexv5hr9c",
+      "link_produto": "https://shopee.com.br/product/1515130648/23893519387",
+      "primeira_publicacao": "2026-12-09T06:17:09",
+      "codigo": "C109"
+    },
     {
       "lote_id": 21,
       "publicado_em": "2026-12-08T18:59:04",
@@ -723,18 +820,6 @@
     {
       "lote_id": 13,
       "publicado_em": "2026-12-01T14:38:43",
-      "item_id": "22892833180",
-      "nome": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
-      "preco": 28.99,
-      "link_afiliado": "https://s.shopee.com.br/AKcaaUghgV",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
-      "link_produto": "https://shopee.com.br/product/832036467/22892833180",
-      "primeira_publicacao": "2026-11-29T22:01:38",
-      "codigo": "C002"
-    },
-    {
-      "lote_id": 13,
-      "publicado_em": "2026-12-01T14:38:43",
       "item_id": "58252352902",
       "nome": "Kit 6 Ponta Bits Magnéticas K5 Ph2 Philips Alta Dureza e Impactos Para Chaves Elétricas",
       "preco": 18.99,
@@ -1223,18 +1308,6 @@
       "link_produto": "https://shopee.com.br/product/1747373994/23399496219",
       "primeira_publicacao": "2026-11-29T23:05:04",
       "codigo": "C008"
-    },
-    {
-      "lote_id": 4,
-      "publicado_em": "2026-11-29T22:01:38",
-      "item_id": "52768536168",
-      "nome": "Parafusadeira e Furadeira a Bateria 12V 25Nm WF 12K3.2 com Maleta e Acessórios WAP",
-      "preco": 169.9,
-      "link_afiliado": "https://s.shopee.com.br/20xPxGOa8P",
-      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-82582-mto6hokrg4xv56",
-      "link_produto": "https://shopee.com.br/product/939446263/52768536168",
-      "primeira_publicacao": "2026-11-29T22:01:38",
-      "codigo": "C001"
     },
     {
       "lote_id": 4,
