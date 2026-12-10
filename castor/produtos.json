@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-09T06:17:12-03:00",
+  "atualizado_em": "2026-12-10T13:10:10-03:00",
   "nicho": "castor",
-  "total_lotes_publicados": 18,
+  "total_lotes_publicados": 19,
   "lotes": [
     4,
     5,
@@ -20,11 +20,108 @@
     18,
     20,
     21,
-    22
+    22,
+    23
   ],
-  "total_itens_brutos": 125,
-  "total_unicos": 109,
+  "total_itens_brutos": 133,
+  "total_unicos": 116,
   "produtos": [
+    {
+      "lote_id": 23,
+      "publicado_em": "2026-12-10T13:10:07",
+      "item_id": "58215846020",
+      "nome": "Prateleiras Lisa 60x20cm Suporte invisível Reta Branco De Parede Livro Organizadora Cozinha Quarto",
+      "preco": 16.5,
+      "link_afiliado": "https://s.shopee.com.br/5LE8UYljIA",
+      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-825aa-mrn8iuseky6877",
+      "link_produto": "https://shopee.com.br/product/1878767711/58215846020",
+      "primeira_publicacao": "2026-11-30T19:50:08",
+      "codigo": "C040"
+    },
+    {
+      "lote_id": 23,
+      "publicado_em": "2026-12-10T13:10:07",
+      "item_id": "23998119464",
+      "nome": "Extensão Elétrica Prolongador Extensor de Cabo Bivolt 110v e 220v",
+      "preco": 20.89,
+      "link_afiliado": "https://s.shopee.com.br/4qHrtdnZ3j",
+      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-81zv5-mn4mw1j91lhfe3",
+      "link_produto": "https://shopee.com.br/product/1138047946/23998119464",
+      "primeira_publicacao": "2026-12-10T13:10:07",
+      "codigo": "C110"
+    },
+    {
+      "lote_id": 23,
+      "publicado_em": "2026-12-10T13:10:07",
+      "item_id": "23091915555",
+      "nome": "1/2/3 Unidades Mini Lanterna Tática Com Led E Zoom Recarregável Usb",
+      "preco": 11.89,
+      "link_afiliado": "https://s.shopee.com.br/BW2L44uwp",
+      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-7renb-m8degyx45xhcb8",
+      "link_produto": "https://shopee.com.br/product/987393610/23091915555",
+      "primeira_publicacao": "2026-12-10T13:10:07",
+      "codigo": "C111"
+    },
+    {
+      "lote_id": 23,
+      "publicado_em": "2026-12-10T13:10:07",
+      "item_id": "23998338580",
+      "nome": "De Ferramentas 40/46 Peças Jogo De Soquetes Chave Catraca Reversível Com Maleta Jogo De Ferramentas Completo",
+      "preco": 25.65,
+      "link_afiliado": "https://s.shopee.com.br/BW2L45Opk",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lb-mumdrkr03thec0",
+      "link_produto": "https://shopee.com.br/product/997025684/23998338580",
+      "primeira_publicacao": "2026-12-10T13:10:07",
+      "codigo": "C112"
+    },
+    {
+      "lote_id": 23,
+      "publicado_em": "2026-12-10T13:10:07",
+      "item_id": "29994225767",
+      "nome": "Kit 7 Pcs Jogo De Brocas Hexagonais Cruzadas De 3-12mm De 4 Bordas Para De Porcelanato De Concreto Vidro",
+      "preco": 38.99,
+      "link_afiliado": "https://s.shopee.com.br/6AnFU5mxNr",
+      "imagem_url": "https://cf.shopee.com.br/file/cn-11134207-820l4-mkhmywnormrs3d",
+      "link_produto": "https://shopee.com.br/product/1738554706/29994225767",
+      "primeira_publicacao": "2026-12-10T13:10:07",
+      "codigo": "C113"
+    },
+    {
+      "lote_id": 23,
+      "publicado_em": "2026-12-10T13:10:07",
+      "item_id": "20397633428",
+      "nome": "Aplicador de Silicone Fechado Pistola Aço Carbono 9 Polegadas Selante Cartucho Cola",
+      "preco": 18.89,
+      "link_afiliado": "https://s.shopee.com.br/7fc3GqhFLE",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-lv1q1h4v0x3jdf",
+      "link_produto": "https://shopee.com.br/product/647127012/20397633428",
+      "primeira_publicacao": "2026-12-10T13:10:07",
+      "codigo": "C114"
+    },
+    {
+      "lote_id": 23,
+      "publicado_em": "2026-12-10T13:10:07",
+      "item_id": "49214505887",
+      "nome": "Estilete Profissional Emborrachado com 10 Lâminas ou sem 18mm Estilete Trabalho Pesado",
+      "preco": 10.9,
+      "link_afiliado": "https://s.shopee.com.br/7Afmfvj9MD",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lv-mqxt1t6crh8n65",
+      "link_produto": "https://shopee.com.br/product/411286117/49214505887",
+      "primeira_publicacao": "2026-12-10T13:10:07",
+      "codigo": "C115"
+    },
+    {
+      "lote_id": 23,
+      "publicado_em": "2026-12-10T13:10:07",
+      "item_id": "40321358196",
+      "nome": "Chave Hidráulica e Inglesa Chave Multifuncional Ajustável para Banheiro Ideal para Torneiras e Pias",
+      "preco": 21.99,
+      "link_afiliado": "https://s.shopee.com.br/5VXYgrp0up",
+      "imagem_url": "https://cf.shopee.com.br/file/cn-11134207-820l4-mfo9yg7a12bue2",
+      "link_produto": "https://shopee.com.br/product/1469102958/40321358196",
+      "primeira_publicacao": "2026-12-10T13:10:07",
+      "codigo": "C116"
+    },
     {
       "lote_id": 22,
       "publicado_em": "2026-12-09T06:17:09",
@@ -912,18 +1009,6 @@
       "link_produto": "https://shopee.com.br/product/1705618260/58264506301",
       "primeira_publicacao": "2026-11-30T19:50:08",
       "codigo": "C039"
-    },
-    {
-      "lote_id": 11,
-      "publicado_em": "2026-11-30T19:50:08",
-      "item_id": "58215846020",
-      "nome": "Prateleiras Lisa 60x20cm Suporte invisível Reta Branco De Parede Livro Organizadora Cozinha Quarto",
-      "preco": 16.5,
-      "link_afiliado": "https://s.shopee.com.br/3B9OrPbnNC",
-      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-825aa-mrn8iuseky6877",
-      "link_produto": "https://shopee.com.br/product/1878767711/58215846020",
-      "primeira_publicacao": "2026-11-30T19:50:08",
-      "codigo": "C040"
     },
     {
       "lote_id": 11,
