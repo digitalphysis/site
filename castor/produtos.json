@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-10T13:10:10-03:00",
+  "atualizado_em": "2026-12-11T07:02:27-03:00",
   "nicho": "castor",
-  "total_lotes_publicados": 19,
+  "total_lotes_publicados": 20,
   "lotes": [
     4,
     5,
@@ -21,11 +21,108 @@
     20,
     21,
     22,
-    23
+    23,
+    24
   ],
-  "total_itens_brutos": 133,
-  "total_unicos": 116,
+  "total_itens_brutos": 141,
+  "total_unicos": 122,
   "produtos": [
+    {
+      "lote_id": 24,
+      "publicado_em": "2026-12-11T07:02:24",
+      "item_id": "23898436184",
+      "nome": "Kit 16 Brocas Diamantadas Serra Copo para Vidro Granito Cerâmica 6-50mm Acessórios Inclusos Ferramentas Profissionais",
+      "preco": 38.98,
+      "link_afiliado": "https://s.shopee.com.br/1Li1JsBS2k",
+      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-7rfhx-m9bbbrv1pe5jab",
+      "link_produto": "https://shopee.com.br/product/1412103756/23898436184",
+      "primeira_publicacao": "2026-12-11T07:02:24",
+      "codigo": "C117"
+    },
+    {
+      "lote_id": 24,
+      "publicado_em": "2026-12-11T07:02:24",
+      "item_id": "23492630391",
+      "nome": "Régua Filtro de Linha com 7 Tomadas Extensão Elétrica 1 Universal 4 USB Bivolt 10A 110v/220v Cabo de 2 Metros Seguro e confiável",
+      "preco": 34.99,
+      "link_afiliado": "https://s.shopee.com.br/8KrlejkK0K",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-lo4mequ479gpff",
+      "link_produto": "https://shopee.com.br/product/728534865/23492630391",
+      "primeira_publicacao": "2026-12-02T08:14:33",
+      "codigo": "C054"
+    },
+    {
+      "lote_id": 24,
+      "publicado_em": "2026-12-11T07:02:24",
+      "item_id": "23493401178",
+      "nome": "Kit 3 em1 Bico Esguicho De Alta Pressão Para Torneira Mangueira Lavagem De Carros Moto Rega Jardim",
+      "preco": 16.99,
+      "link_afiliado": "https://s.shopee.com.br/4Vf35gzOdc",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lg-mtjlhwainxmq17",
+      "link_produto": "https://shopee.com.br/product/698893413/23493401178",
+      "primeira_publicacao": "2026-12-11T07:02:24",
+      "codigo": "C118"
+    },
+    {
+      "lote_id": 24,
+      "publicado_em": "2026-12-11T07:02:24",
+      "item_id": "22294375033",
+      "nome": "Kit Peças Fita Dupla Face Extra Forte Transparente NanoGel Silicone Mágica Adesiva Cola na Parede Móvel Porta",
+      "preco": 9.99,
+      "link_afiliado": "https://s.shopee.com.br/4LLctO01yb",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-81z1k-me00pzi5xkow75",
+      "link_produto": "https://shopee.com.br/product/1388228431/22294375033",
+      "primeira_publicacao": "2026-12-11T07:02:24",
+      "codigo": "C119"
+    },
+    {
+      "lote_id": 24,
+      "publicado_em": "2026-12-11T07:02:24",
+      "item_id": "19298324245",
+      "nome": "Sifão Sanfonado Pia Flexível Extensível Universal Branco Para Cuba Banheiro, Cozinha, Tanque DUPLO PLASTUNING",
+      "preco": 15.9,
+      "link_afiliado": "https://s.shopee.com.br/AAJPq6dLHn",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfn2bn47kvlx2e",
+      "link_produto": "https://shopee.com.br/product/1245760190/19298324245",
+      "primeira_publicacao": "2026-12-11T07:02:24",
+      "codigo": "C120"
+    },
+    {
+      "lote_id": 24,
+      "publicado_em": "2026-12-11T07:02:24",
+      "item_id": "58217601055",
+      "nome": "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Completo com Maleta",
+      "preco": 95.99,
+      "link_afiliado": "https://s.shopee.com.br/6VQ7TMrIjB",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820m5-mv3iib53t4owb4",
+      "link_produto": "https://shopee.com.br/product/728389176/58217601055",
+      "primeira_publicacao": "2026-11-30T19:50:08",
+      "codigo": "C038"
+    },
+    {
+      "lote_id": 24,
+      "publicado_em": "2026-12-11T07:02:24",
+      "item_id": "22493052160",
+      "nome": "Jogo De Chaves e Ferramentas - Catraca Soquete Aço Crv 1/4 E Chave Allen Completo Profissional | BN",
+      "preco": 24.9,
+      "link_afiliado": "https://s.shopee.com.br/20xi76DAx0",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820m8-mtbbc7lsizggfd",
+      "link_produto": "https://shopee.com.br/product/1258878023/22493052160",
+      "primeira_publicacao": "2026-12-11T07:02:24",
+      "codigo": "C121"
+    },
+    {
+      "lote_id": 24,
+      "publicado_em": "2026-12-11T07:02:24",
+      "item_id": "58264121184",
+      "nome": "Extensão Elétrica 10A Tripolar Bivolt com Cabo Reforçado Alta Segurança e Resistência 2M 3M 5M 10M",
+      "preco": 12.39,
+      "link_afiliado": "https://s.shopee.com.br/9fN9FBje6D",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lk-ms457s7r9wjocd",
+      "link_produto": "https://shopee.com.br/product/410526424/58264121184",
+      "primeira_publicacao": "2026-12-11T07:02:24",
+      "codigo": "C122"
+    },
     {
       "lote_id": 23,
       "publicado_em": "2026-12-10T13:10:07",
@@ -869,18 +966,6 @@
     {
       "lote_id": 14,
       "publicado_em": "2026-12-02T08:14:33",
-      "item_id": "23492630391",
-      "nome": "Régua Filtro de Linha com 7 Tomadas Extensão Elétrica 1 Universal 4 USB Bivolt 10A 110v/220v Cabo de 2 Metros Seguro e confiável",
-      "preco": 31.99,
-      "link_afiliado": "https://s.shopee.com.br/9V3UgsP8Ik",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-lo4mequ479gpff",
-      "link_produto": "https://shopee.com.br/product/728534865/23492630391",
-      "primeira_publicacao": "2026-12-02T08:14:33",
-      "codigo": "C054"
-    },
-    {
-      "lote_id": 14,
-      "publicado_em": "2026-12-02T08:14:33",
       "item_id": "22493876691",
       "nome": "Jogo 10/15 Brocas Diamantadas Serra Copo furar Vidro Granito Ceramica 6 a 50 mm kit ferramentas",
       "preco": 24.9,
@@ -925,18 +1010,6 @@
       "link_produto": "https://shopee.com.br/product/1504466128/58252352902",
       "primeira_publicacao": "2026-11-30T00:18:41",
       "codigo": "C014"
-    },
-    {
-      "lote_id": 12,
-      "publicado_em": "2026-12-01T11:52:40",
-      "item_id": "58217601055",
-      "nome": "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Completo com Maleta",
-      "preco": 95.99,
-      "link_afiliado": "https://s.shopee.com.br/1BOLATqSxR",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820m5-mv3iib53t4owb4",
-      "link_produto": "https://shopee.com.br/product/728389176/58217601055",
-      "primeira_publicacao": "2026-11-30T19:50:08",
-      "codigo": "C038"
     },
     {
       "lote_id": 12,
