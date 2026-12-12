@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-11T07:02:27-03:00",
+  "atualizado_em": "2026-12-12T19:21:06-03:00",
   "nicho": "castor",
-  "total_lotes_publicados": 20,
+  "total_lotes_publicados": 21,
   "lotes": [
     4,
     5,
@@ -22,11 +22,84 @@
     21,
     22,
     23,
-    24
+    24,
+    26
   ],
-  "total_itens_brutos": 141,
-  "total_unicos": 122,
+  "total_itens_brutos": 147,
+  "total_unicos": 128,
   "produtos": [
+    {
+      "lote_id": 26,
+      "publicado_em": "2026-12-12T19:21:04",
+      "item_id": "23693597164",
+      "nome": "Lanterna Super Potente Led Militar 3 Em 1 T9 Tática Forte Longo Alcance recarregável pesca camping",
+      "preco": 21.98,
+      "link_afiliado": "https://s.shopee.com.br/20xjiINXSK",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820le-mo9z6tpllqth9e",
+      "link_produto": "https://shopee.com.br/product/286633693/23693597164",
+      "primeira_publicacao": "2026-12-12T19:21:04",
+      "codigo": "C129"
+    },
+    {
+      "lote_id": 26,
+      "publicado_em": "2026-12-12T19:21:04",
+      "item_id": "23898002737",
+      "nome": "Extensão Elétrica 2, 3, 5, 10 (METROS) Bivolt - Tomadas Tripolares Preta",
+      "preco": 12.49,
+      "link_afiliado": "https://s.shopee.com.br/7KzG463Iu4",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-81ztw-ml2qgwvkc1s283",
+      "link_produto": "https://shopee.com.br/product/584519708/23898002737",
+      "primeira_publicacao": "2026-12-12T19:21:04",
+      "codigo": "C130"
+    },
+    {
+      "lote_id": 26,
+      "publicado_em": "2026-12-12T19:21:04",
+      "item_id": "22894015375",
+      "nome": "Suporte Reforçado Adesivo Prateleira Mão Francesa Cantoneira",
+      "preco": 19.8,
+      "link_afiliado": "https://s.shopee.com.br/3VmYLfsvA2",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9tz21cx9v7d24",
+      "link_produto": "https://shopee.com.br/product/1051950257/22894015375",
+      "primeira_publicacao": "2026-12-12T19:21:04",
+      "codigo": "C131"
+    },
+    {
+      "lote_id": 26,
+      "publicado_em": "2026-12-12T19:21:04",
+      "item_id": "58263239667",
+      "nome": "Estilete Multifuncional Aço Inox Retrátil com Régua Chave de Boca Abridor de Garrafas Profissional",
+      "preco": 15.1,
+      "link_afiliado": "https://s.shopee.com.br/1gKtJgTLRC",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820m7-mpxju1f1340203",
+      "link_produto": "https://shopee.com.br/product/1842397153/58263239667",
+      "primeira_publicacao": "2026-12-12T19:21:04",
+      "codigo": "C132"
+    },
+    {
+      "lote_id": 26,
+      "publicado_em": "2026-12-12T19:21:04",
+      "item_id": "8929263813",
+      "nome": "Fita Veda Rosca 18Mm X 10M Hydro",
+      "preco": 2.1,
+      "link_afiliado": "https://s.shopee.com.br/2BH9ubRRQL",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820le-moh4dwj2r5s5da",
+      "link_produto": "https://shopee.com.br/product/404915738/8929263813",
+      "primeira_publicacao": "2026-12-12T19:21:04",
+      "codigo": "C133"
+    },
+    {
+      "lote_id": 26,
+      "publicado_em": "2026-12-12T19:21:04",
+      "item_id": "58207061715",
+      "nome": "Escada banqueta de alumínio 1 degrau e patamar reforçada qualidade",
+      "preco": 79.1,
+      "link_afiliado": "https://s.shopee.com.br/1Li2v4UXqu",
+      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-8262q-mlxm3vvscf7k54",
+      "link_produto": "https://shopee.com.br/product/1773693821/58207061715",
+      "primeira_publicacao": "2026-12-12T19:21:04",
+      "codigo": "C134"
+    },
     {
       "lote_id": 24,
       "publicado_em": "2026-12-11T07:02:24",
