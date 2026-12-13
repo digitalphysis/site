@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-12T19:21:06-03:00",
+  "atualizado_em": "2026-12-13T07:54:32-03:00",
   "nicho": "castor",
-  "total_lotes_publicados": 21,
+  "total_lotes_publicados": 22,
   "lotes": [
     4,
     5,
@@ -23,11 +23,108 @@
     22,
     23,
     24,
-    26
+    26,
+    28
   ],
-  "total_itens_brutos": 147,
-  "total_unicos": 128,
+  "total_itens_brutos": 155,
+  "total_unicos": 134,
   "produtos": [
+    {
+      "lote_id": 28,
+      "publicado_em": "2026-12-13T07:54:29",
+      "item_id": "20699596774",
+      "nome": "Adaptador Mandril Engate Rápido Soquetes Brocas Bits Parafusadeira e Furadeira Encaixe Sextavado",
+      "preco": 19.9,
+      "link_afiliado": "https://s.shopee.com.br/2gDS8vxksK",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5enx9tywnua28",
+      "link_produto": "https://shopee.com.br/product/572188342/20699596774",
+      "primeira_publicacao": "2026-12-13T07:54:29",
+      "codigo": "C136"
+    },
+    {
+      "lote_id": 28,
+      "publicado_em": "2026-12-13T07:54:29",
+      "item_id": "20796944257",
+      "nome": "1/2/3 unidades Mini Lanterna Tática Com Led E Zoom Recarregável Usb",
+      "preco": 13.48,
+      "link_afiliado": "https://s.shopee.com.br/30qIXXw0Nr",
+      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-7ren5-m8dedvlz1xrq2c",
+      "link_produto": "https://shopee.com.br/product/390307022/20796944257",
+      "primeira_publicacao": "2026-12-13T07:54:29",
+      "codigo": "C137"
+    },
+    {
+      "lote_id": 28,
+      "publicado_em": "2026-12-13T07:54:29",
+      "item_id": "58270301620",
+      "nome": "KIT Com 2 Suporte Mão Francesa Retrátil e Dobrável Reforçado para Prateleira e Mesa - 20/25/30/35cm",
+      "preco": 22.72,
+      "link_afiliado": "https://s.shopee.com.br/2qWsLEwz0j",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820ll-mvo8nwdv0mbne2",
+      "link_produto": "https://shopee.com.br/product/1574625104/58270301620",
+      "primeira_publicacao": "2026-12-13T07:54:29",
+      "codigo": "C138"
+    },
+    {
+      "lote_id": 28,
+      "publicado_em": "2026-12-13T07:54:29",
+      "item_id": "23493188071",
+      "nome": "Sifão Flexível Sanfonado Ajustável Pia Cozinha Tanque -  Branco",
+      "preco": 10.9,
+      "link_afiliado": "https://s.shopee.com.br/2Vu1wcyOF3",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-lydsvtsw661xef",
+      "link_produto": "https://shopee.com.br/product/1245760190/23493188071",
+      "primeira_publicacao": "2026-12-13T07:54:29",
+      "codigo": "C139"
+    },
+    {
+      "lote_id": 28,
+      "publicado_em": "2026-12-13T07:54:29",
+      "item_id": "53456548211",
+      "nome": "Estilete Profissional Metal 9mm Inox Para Acabamento Preciso",
+      "preco": 3.99,
+      "link_afiliado": "https://s.shopee.com.br/2BHBY0zev1",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820mf-ml86ikzs7cp12d",
+      "link_produto": "https://shopee.com.br/product/378087964/53456548211",
+      "primeira_publicacao": "2026-12-13T07:54:29",
+      "codigo": "C140"
+    },
+    {
+      "lote_id": 28,
+      "publicado_em": "2026-12-13T07:54:29",
+      "item_id": "11622193353",
+      "nome": "Kit Completo Papel de Parede Líquido Ecocollor diversas cores + Desempenadeira",
+      "preco": 62.89,
+      "link_afiliado": "https://s.shopee.com.br/1W1Ukn6Wkz",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-m177yl1suudqbd",
+      "link_produto": "https://shopee.com.br/product/481881898/11622193353",
+      "primeira_publicacao": "2026-12-04T20:29:41",
+      "codigo": "C061"
+    },
+    {
+      "lote_id": 28,
+      "publicado_em": "2026-12-13T07:54:29",
+      "item_id": "23193544994",
+      "nome": "Alicate Universal Titanium Descascador Crimpador Ultra Forte",
+      "preco": 29.9,
+      "link_afiliado": "https://s.shopee.com.br/115E9s8MVe",
+      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-7reoc-m2y0kz5uujsd0f",
+      "link_produto": "https://shopee.com.br/product/1319914491/23193544994",
+      "primeira_publicacao": "2026-12-02T08:14:33",
+      "codigo": "C053"
+    },
+    {
+      "lote_id": 28,
+      "publicado_em": "2026-12-13T07:54:29",
+      "item_id": "23197416358",
+      "nome": "Parafusadeira Furadeira de Impacto Sem Fio 21V Bivolt 110/220V Kit Maleta com 2 Baterias 28 Peças",
+      "preco": 135.49,
+      "link_afiliado": "https://s.shopee.com.br/8AYOh2h4yr",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820m8-mlczxisdlt6sf6",
+      "link_produto": "https://shopee.com.br/product/480622455/23197416358",
+      "primeira_publicacao": "2026-12-13T07:54:29",
+      "codigo": "C135"
+    },
     {
       "lote_id": 26,
       "publicado_em": "2026-12-12T19:21:04",
@@ -931,18 +1028,6 @@
     {
       "lote_id": 15,
       "publicado_em": "2026-12-04T20:29:41",
-      "item_id": "11622193353",
-      "nome": "Kit Completo Papel de Parede Líquido Ecocollor diversas cores + Desempenadeira",
-      "preco": 62.89,
-      "link_afiliado": "https://s.shopee.com.br/907HHjFCFz",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-m177yl1suudqbd",
-      "link_produto": "https://shopee.com.br/product/481881898/11622193353",
-      "primeira_publicacao": "2026-12-04T20:29:41",
-      "codigo": "C061"
-    },
-    {
-      "lote_id": 15,
-      "publicado_em": "2026-12-04T20:29:41",
       "item_id": "18399729464",
       "nome": "5/3/1 Discos Diamantado Para Corte De Vidro Porcelanato Piso e Cerâmica 100mm X 20mm",
       "preco": 35.88,
@@ -1023,18 +1108,6 @@
       "link_produto": "https://shopee.com.br/product/1866976757/58266565437",
       "primeira_publicacao": "2026-12-02T08:14:33",
       "codigo": "C052"
-    },
-    {
-      "lote_id": 14,
-      "publicado_em": "2026-12-02T08:14:33",
-      "item_id": "23193544994",
-      "nome": "Alicate Universal Titanium Descascador Crimpador Ultra Forte",
-      "preco": 29.9,
-      "link_afiliado": "https://s.shopee.com.br/4B1yL4fRvr",
-      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-7reoc-m2y0kz5uujsd0f",
-      "link_produto": "https://shopee.com.br/product/1319914491/23193544994",
-      "primeira_publicacao": "2026-12-02T08:14:33",
-      "codigo": "C053"
     },
     {
       "lote_id": 14,
