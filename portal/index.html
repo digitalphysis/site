@@ -93,6 +93,8 @@
   }
   .btn-gold{background:var(--gold);color:var(--gold-ink);box-shadow:0 8px 24px rgba(0,0,16,.35)}
   .btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,16,.4)}
+  .btn-whats{background:#25d366;color:#06301a;box-shadow:0 8px 24px rgba(0,0,16,.35)}
+  .btn-whats:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,16,.4)}
   .btn-ghost{background:rgba(0,6,51,.35);color:var(--white);border-color:rgba(255,255,255,.45)}
   .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
   .btn-sm{min-height:46px;padding:10px 22px;font-size:14px}
@@ -251,8 +253,7 @@
   }
   .plan h3{font-size:23px;font-weight:900;margin:0 0 8px}
   .plan .for{color:var(--muted);font-size:15px;margin:0 0 24px;min-height:3em}
-  .price{font-family:"Montserrat",sans-serif;font-weight:900;font-size:40px;line-height:1;color:var(--white)}
-  .price small{font-size:15px;color:var(--muted-2);font-weight:700}
+  .price{font-family:"Montserrat",sans-serif;font-weight:900;font-size:30px;line-height:1.15;color:var(--gold)}
   .plan .deadline{color:var(--gold);font-weight:700;font-size:14.5px;margin:12px 0 24px}
   .plan ul{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:11px;color:var(--muted);font-size:15px}
   .plan li{display:flex;gap:10px;align-items:flex-start}
@@ -302,27 +303,13 @@
   details[open] summary::after{content:"−"}
   details p{color:var(--muted);margin:0;padding:0 0 22px;max-width:46em}
 
-  /* ---------- pedido ---------- */
-  .order-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
-  .order-panel{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:32px}
-  .order-panel h3{font-size:24px;font-weight:900;margin:0 0 8px}
-  .order-panel>p{color:var(--muted);margin:0 0 26px}
-  .field{margin-bottom:18px}
-  label{display:block;font-family:"Montserrat",sans-serif;font-weight:800;font-size:14px;margin-bottom:8px}
-  input,select,textarea{
-    width:100%;min-height:52px;border-radius:14px;border:1px solid var(--line);
-    background:rgba(0,3,43,.72);color:var(--white);padding:13px 15px;
+  /* ---------- contato ---------- */
+  .contact-panel{
+    max-width:760px;margin:0 auto;text-align:center;
+    background:var(--card);border:1px solid var(--line);border-radius:26px;padding:44px 36px;
   }
-  textarea{min-height:118px;resize:vertical}
-  input::placeholder,textarea::placeholder{color:#8f99cf}
-  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .message-preview{
-    white-space:pre-wrap;word-break:break-word;background:rgba(0,3,43,.78);border:1px dashed rgba(251,195,88,.55);
-    border-radius:18px;padding:22px;color:var(--muted);min-height:250px;font-size:15.5px;
-  }
-  .copy-status{min-height:28px;color:var(--gold);font-weight:700;font-size:14.5px;margin:14px 0 0}
-  .order-panel .btn{width:100%;margin-top:18px}
-  .contact-note{margin-top:20px;color:var(--muted-2);font-size:14.5px;text-align:center}
+  .contact-panel .btn{min-height:58px;padding:15px 36px;font-size:17px}
+  .contact-note{margin:22px 0 0;color:var(--muted-2);font-size:14.5px}
   .contact-note strong{color:var(--white)}
 
   footer{border-top:1px solid var(--line-soft);padding:42px 0 54px;background:rgba(0,3,43,.52)}
@@ -347,7 +334,6 @@
     .niches{grid-template-columns:repeat(3,1fr)}
     .steps{grid-template-columns:repeat(2,1fr)}
     .investment-notes{grid-template-columns:1fr}
-    .order-grid{grid-template-columns:1fr}
     .logo-panel{max-width:560px;width:100%;margin:0 auto}
   }
   @media (max-width:640px){
@@ -389,14 +375,14 @@
     .niche p{font-size:12.5px}
     .niches-note{padding:18px}
     .plan{padding:30px 24px}
-    .price{font-size:37px}
+    .price{font-size:28px}
     .process-visual img{aspect-ratio:16/10}
     .steps{grid-template-columns:1fr}
     .logo-panel{min-height:360px;padding:36px 24px;border-radius:24px}
     .logo-panel img{width:158px;height:158px}
     .credential-grid{grid-template-columns:1fr}
-    .order-panel{padding:26px 22px}
-    .field-row{grid-template-columns:1fr}
+    .contact-panel{padding:34px 22px}
+    .contact-panel .btn{width:100%}
     .footer-in{flex-direction:column;align-items:flex-start}
     footer p{text-align:left}
     .mobile-cta{
@@ -405,10 +391,8 @@
       background:linear-gradient(180deg,rgba(0,8,67,.88),#000843);
       border-top:1px solid rgba(251,195,88,.45);
       box-shadow:0 -14px 38px rgba(0,0,16,.55);
-      transform:translateY(120%);opacity:0;pointer-events:none;
-      transition:transform .25s ease,opacity .25s ease;
     }
-    .mobile-cta.visible{transform:none;opacity:1;pointer-events:auto}
+    body{padding-bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
     .mobile-cta .btn{width:100%;min-height:54px}
   }
   @media (prefers-reduced-motion:reduce){
@@ -469,7 +453,7 @@
       <a href="#formatos">Formatos</a>
       <a href="#processo">Processo</a>
       <a href="#duvidas">Dúvidas</a>
-      <a class="btn btn-gold btn-sm" href="#pedido">Montar meu pedido</a>
+      <a class="btn btn-gold btn-sm" href="https://wa.me/5521992417021" target="_blank" rel="noopener">Falar no WhatsApp</a>
     </nav>
   </div>
 </header>
@@ -482,8 +466,8 @@
         <h1 id="hero-title">Sites e landing pages que levam <span class="gold">evolução</span> ao seu negócio</h1>
         <p class="hero-sub">A gente cria ou refaz o site do seu negócio para o cliente <strong>entender o que você faz e chamar você</strong>, sem depender só de rede social.</p>
         <div class="hero-ctas">
-          <a class="btn btn-gold" href="#pedido">Montar meu pedido <svg width="19" height="19" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-ghost" href="#formatos">Ver formatos e valores</a>
+          <a class="btn btn-whats" href="https://wa.me/5521992417021" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#i-chat"/></svg> Chamar no WhatsApp</a>
+          <a class="btn btn-ghost" href="#formatos">Ver formatos</a>
         </div>
         <ul class="hero-points">
           <li><svg width="20" height="20" aria-hidden="true"><use href="#i-globe"/></svg><span>Atendimento online, de onde você estiver.</span></li>
@@ -612,30 +596,30 @@
 
   <section class="section-deep" id="formatos" aria-labelledby="formatos-title">
     <div class="wrap">
-      <p class="kicker">Formatos e investimento</p>
+      <p class="kicker">Formatos</p>
       <h2 id="formatos-title">Três tamanhos, <span class="gold">sem letra miúda</span></h2>
-      <p class="lead">Os valores abaixo são a referência. Antes de qualquer pagamento, você recebe a proposta fechada, com prazo e o que está incluído.</p>
+      <p class="lead">Cada negócio é um caso, então o valor é fechado sob proposta. Antes de qualquer pagamento, você recebe a proposta com valor, prazo e o que está incluído.</p>
       <div class="plans">
         <article class="plan reveal">
           <h3>Essencial</h3>
           <p class="for">Uma página só, para apresentar seu trabalho e gerar contato.</p>
-          <div class="price"><small>R$</small> 1.490</div>
+          <div class="price">Sob proposta</div>
           <p class="deadline">Até 48 horas após materiais e aprovação</p>
           <ul>
             <li><svg width="19" height="19" aria-hidden="true"><use href="#i-check"/></svg><span>Página única responsiva</span></li>
             <li><svg width="19" height="19" aria-hidden="true"><use href="#i-check"/></svg><span>Serviços principais e diferenciais</span></li>
-            <li><svg width="19" height="19" aria-hidden="true"><use href="#i-check"/></svg><span>Botões de contato com mensagem pronta</span></li>
+            <li><svg width="19" height="19" aria-hidden="true"><use href="#i-check"/></svg><span>Botões de contato direto</span></li>
             <li><svg width="19" height="19" aria-hidden="true"><use href="#i-check"/></svg><span>Base essencial para busca</span></li>
             <li><svg width="19" height="19" aria-hidden="true"><use href="#i-check"/></svg><span>Publicação e teste dos links</span></li>
             <li><svg width="19" height="19" aria-hidden="true"><use href="#i-check"/></svg><span>2 rodadas de ajustes</span></li>
           </ul>
-          <button class="btn btn-ghost choose-plan" type="button" data-plan="Essencial — R$ 1.490">Escolher Essencial</button>
+          <a class="btn btn-ghost" href="https://wa.me/5521992417021" target="_blank" rel="noopener">Quero o Essencial</a>
         </article>
         <article class="plan featured reveal">
           <span class="plan-badge">Mais completo</span>
           <h3>Profissional</h3>
           <p class="for">Site completo, para responder as dúvidas do cliente antes da primeira conversa.</p>
-          <div class="price"><small>R$</small> 2.490</div>
+          <div class="price">Sob proposta</div>
           <p class="deadline">3 a 5 dias úteis após materiais completos</p>
           <ul>
             <li><svg width="19" height="19" aria-hidden="true"><use href="#i-check"/></svg><span>Tudo do Essencial</span></li>
@@ -645,12 +629,12 @@
             <li><svg width="19" height="19" aria-hidden="true"><use href="#i-check"/></svg><span>Catálogo simples de serviços ou planos</span></li>
             <li><svg width="19" height="19" aria-hidden="true"><use href="#i-check"/></svg><span>Orientação rápida de uso</span></li>
           </ul>
-          <button class="btn btn-gold choose-plan" type="button" data-plan="Profissional — R$ 2.490">Escolher Profissional</button>
+          <a class="btn btn-gold" href="https://wa.me/5521992417021" target="_blank" rel="noopener">Quero o Profissional</a>
         </article>
         <article class="plan reveal">
           <h3>Completo</h3>
           <p class="for">Para quem tem mais serviços, campanhas ou quer uma estrutura maior.</p>
-          <div class="price"><small>R$</small> 3.990</div>
+          <div class="price">Sob proposta</div>
           <p class="deadline">5 a 7 dias úteis após materiais completos</p>
           <ul>
             <li><svg width="19" height="19" aria-hidden="true"><use href="#i-check"/></svg><span>Tudo do Profissional</span></li>
@@ -660,13 +644,13 @@
             <li><svg width="19" height="19" aria-hidden="true"><use href="#i-check"/></svg><span>Textos revisados a partir das suas informações</span></li>
             <li><svg width="19" height="19" aria-hidden="true"><use href="#i-check"/></svg><span>Checklist de divulgação no lançamento</span></li>
           </ul>
-          <button class="btn btn-ghost choose-plan" type="button" data-plan="Completo — R$ 3.990">Escolher Completo</button>
+          <a class="btn btn-ghost" href="https://wa.me/5521992417021" target="_blank" rel="noopener">Quero o Completo</a>
         </article>
       </div>
       <div class="investment-notes">
         <div class="investment-note reveal"><strong>Pagamento em duas partes</strong>50% para começar e 50% na publicação, via Pix, conforme proposta aprovada.</div>
         <div class="investment-note reveal"><strong>Já tem um site?</strong>A gente olha a página atual e orça a reforma. Nem sempre precisa refazer tudo.</div>
-        <div class="investment-note reveal"><strong>Manutenção opcional</strong>A partir de R$ 149/mês para ajustes pequenos e conferência dos links. Sem fidelidade.</div>
+        <div class="investment-note reveal"><strong>Manutenção opcional</strong>Ajustes pequenos e conferência dos links, com valor combinado na proposta. Sem fidelidade.</div>
       </div>
       <p style="color:var(--muted-2);font-size:14px;margin:22px 0 0">Domínio e hospedagem não estão incluídos e ficam contratados no seu nome, sempre que possível.</p>
     </div>
@@ -745,84 +729,14 @@
     </div>
   </section>
 
-  <section class="section-deep" id="pedido" aria-labelledby="pedido-title">
+  <section class="section-deep" id="pedido" aria-labelledby="contato-title">
     <div class="wrap">
-      <p class="kicker">Próximo passo</p>
-      <h2 id="pedido-title">Conta pra gente <span class="gold">o que você precisa</span></h2>
-      <p class="lead">Preencha rapidinho, copie a mensagem pronta e envie. A gente responde com os próximos passos.</p>
-      <div class="order-grid">
-        <form class="order-panel reveal" id="order-form">
-          <h3>Seu projeto</h3>
-          <p>Sem cadastro e sem compromisso.</p>
-          <div class="field-row">
-            <div class="field">
-              <label for="field-name">Seu nome</label>
-              <input id="field-name" name="name" type="text" autocomplete="name" placeholder="Ex.: Ana Silva" />
-            </div>
-            <div class="field">
-              <label for="field-business">Negócio ou profissão</label>
-              <input id="field-business" name="business" type="text" autocomplete="organization" placeholder="Ex.: Clínica, consultoria, loja..." />
-            </div>
-          </div>
-          <div class="field-row">
-            <div class="field">
-              <label for="field-need">O que você precisa?</label>
-              <select id="field-need" name="need">
-                <option value="criar um site novo">Criar um site novo</option>
-                <option value="reformular meu site atual">Reformular meu site atual</option>
-                <option value="criar uma landing page">Criar uma landing page</option>
-                <option value="atualizar informações do meu site">Atualizar informações do site</option>
-                <option value="entender qual formato faz sentido">Entender qual formato faz sentido</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="field-goal">Objetivo principal</label>
-              <select id="field-goal" name="goal">
-                <option value="receber agendamentos">Receber agendamentos</option>
-                <option value="receber pedidos de orçamento">Receber pedidos de orçamento</option>
-                <option value="apresentar meu trabalho com mais credibilidade">Apresentar meu trabalho</option>
-                <option value="vender um produto, curso ou serviço">Vender produto, curso ou serviço</option>
-                <option value="ser encontrado com mais facilidade">Ser encontrado com facilidade</option>
-              </select>
-            </div>
-          </div>
-          <div class="field-row">
-            <div class="field">
-              <label for="field-plan">Formato de interesse</label>
-              <select id="field-plan" name="plan">
-                <option value="ainda não sei">Ainda não sei</option>
-                <option value="Essencial — R$ 1.490">Essencial — R$ 1.490</option>
-                <option value="Profissional — R$ 2.490">Profissional — R$ 2.490</option>
-                <option value="Completo — R$ 3.990">Completo — R$ 3.990</option>
-                <option value="reformulação/atualização sob análise">Reformulação sob análise</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="field-timing">Quando quer começar?</label>
-              <select id="field-timing" name="timing">
-                <option value="o quanto antes">O quanto antes</option>
-                <option value="nas próximas semanas">Nas próximas semanas</option>
-                <option value="ainda estou avaliando">Ainda estou avaliando</option>
-              </select>
-            </div>
-          </div>
-          <div class="field">
-            <label for="field-details">Algo importante que devemos saber? <span style="color:var(--muted-2);font-family:Inter,sans-serif;font-weight:500">(opcional)</span></label>
-            <textarea id="field-details" name="details" placeholder="Ex.: já tenho domínio, quero migrar do Instagram, preciso divulgar um lançamento..."></textarea>
-          </div>
-        </form>
-
-        <div class="order-panel reveal" aria-labelledby="message-title">
-          <h3 id="message-title">Mensagem pronta</h3>
-          <p>Confira, copie e mande pelo WhatsApp ou Instagram.</p>
-          <div class="message-preview" id="message-preview" aria-live="polite"></div>
-          <button class="btn btn-gold" type="button" id="copy-message">
-            <svg width="20" height="20" aria-hidden="true"><use href="#i-copy"/></svg>
-            Copiar mensagem
-          </button>
-          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
-          <p class="contact-note">No Instagram: <strong>@digital.physis</strong><br />Se recebeu esta página de alguém, pode enviar a mensagem pelo mesmo canal.</p>
-        </div>
+      <div class="contact-panel reveal">
+        <p class="kicker">Próximo passo</p>
+        <h2 id="contato-title" style="margin-left:auto;margin-right:auto">Me chama no <span class="gold">WhatsApp</span></h2>
+        <p class="lead" style="margin:0 auto 32px">Sem formulário e sem compromisso. Me conta o que seu negócio precisa e eu te digo, com sinceridade, qual formato faz sentido para você.</p>
+        <a class="btn btn-whats" href="https://wa.me/5521992417021" target="_blank" rel="noopener"><svg width="22" height="22" aria-hidden="true"><use href="#i-chat"/></svg> Chamar no WhatsApp</a>
+        <p class="contact-note">Quem responde sou eu, Daniel.<br />Se preferir, também estou no Instagram: <strong>@digital.physis</strong></p>
       </div>
     </div>
   </section>
@@ -840,6 +754,9 @@
     <p>Atendimento online para profissionais e empresas.<br />© <span id="year">2026</span> PHYSIS. Todos os direitos reservados.</p>
   </div>
 </footer>
+<div class="mobile-cta">
+  <a class="btn btn-whats" href="https://wa.me/5521992417021" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#i-chat"/></svg> Chamar no WhatsApp</a>
+</div>
 </div>
 
 <script>
@@ -853,7 +770,7 @@
       checks: [
         "Serviços e público atendido logo no início",
         "Forma de atendimento e disponibilidade claras",
-        "Botão direto com mensagem inicial pronta"
+        "Botão direto para o WhatsApp"
       ],
       eyebrow: "Atendimento online e presencial",
       phoneHeading: "Tudo claro para você agendar",
@@ -940,86 +857,6 @@
     });
   });
   renderObjective("agendar");
-
-  var fields = {
-    name: document.getElementById("field-name"),
-    business: document.getElementById("field-business"),
-    need: document.getElementById("field-need"),
-    goal: document.getElementById("field-goal"),
-    plan: document.getElementById("field-plan"),
-    timing: document.getElementById("field-timing"),
-    details: document.getElementById("field-details")
-  };
-  var preview = document.getElementById("message-preview");
-  var status = document.getElementById("copy-status");
-
-  function clean(value){
-    return value.replace(/\s+/g, " ").trim();
-  }
-
-  function buildMessage(){
-    var name = clean(fields.name.value);
-    var business = clean(fields.business.value);
-    var details = fields.details.value.trim();
-    var lines = [];
-    lines.push("Olá, PHYSIS Portal! " + (name ? "Meu nome é " + name + "." : "Quero conversar sobre um site."));
-    if(business) lines.push("Meu negócio/profissão: " + business + ".");
-    lines.push("Preciso " + fields.need.value + ".");
-    lines.push("Meu objetivo principal é " + fields.goal.value + ".");
-    lines.push("Formato de interesse: " + fields.plan.value + ".");
-    lines.push("Quero começar " + fields.timing.value + ".");
-    if(details) lines.push("Detalhe importante: " + details);
-    lines.push("Podem me passar os próximos passos?");
-    return lines.join("\n");
-  }
-
-  function updatePreview(){
-    preview.textContent = buildMessage();
-    status.textContent = "";
-  }
-
-  Object.keys(fields).forEach(function(key){
-    fields[key].addEventListener("input", updatePreview);
-    fields[key].addEventListener("change", updatePreview);
-  });
-  updatePreview();
-
-  document.querySelectorAll(".choose-plan").forEach(function(button){
-    button.addEventListener("click", function(){
-      fields.plan.value = button.getAttribute("data-plan");
-      updatePreview();
-      document.getElementById("pedido").scrollIntoView({behavior:"smooth", block:"start"});
-      window.setTimeout(function(){ fields.name.focus({preventScroll:true}); }, 650);
-    });
-  });
-
-  document.getElementById("copy-message").addEventListener("click", function(){
-    var message = buildMessage();
-    function done(){
-      status.textContent = "Mensagem copiada. Agora é só colar no WhatsApp ou Instagram.";
-    }
-    function fallback(){
-      var area = document.createElement("textarea");
-      area.value = message;
-      area.setAttribute("readonly", "");
-      area.style.position = "fixed";
-      area.style.opacity = "0";
-      document.body.appendChild(area);
-      area.select();
-      try {
-        document.execCommand("copy");
-        done();
-      } catch(e) {
-        status.textContent = "Não consegui copiar automaticamente. Selecione a mensagem acima e copie manualmente.";
-      }
-      document.body.removeChild(area);
-    }
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(message).then(done).catch(fallback);
-    } else {
-      fallback();
-    }
-  });
 
   document.getElementById("year").textContent = new Date().getFullYear();
 
