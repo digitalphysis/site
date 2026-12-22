@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade — physis Sentinel</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:#090d16; color:#e2e8f0;
+         max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.65; }
+  h1 { font-size: 28px; line-height:1.25; } h2 { font-size: 20px; margin-top: 32px; color:#38bdf8; }
+  a { color:#38bdf8; } code { background:#172033; padding:1px 6px; border-radius:6px; }
+  li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<h1>Política de privacidade — physis Sentinel (extensão Chrome)</h1>
+<p>Última atualização: 22 de dezembro de 2026.</p>
+<p>A extensão <strong>physis Sentinel</strong> mostra o percentual usado das cotas das suas contas de IA e sincroniza esses números com o app physis Sentinel do próprio usuário. Esta política descreve exatamente o que a extensão acessa, o que ela envia, para onde, e o que ela nunca faz.</p>
+<h2>O que a extensão acessa</h2>
+<ul><li><strong>Cota do Grok e do Claude</strong>: a extensão consulta, a cada minuto, os endpoints de limite/uso do grok.com e do claude.ai usando a sessão que você já tem aberta no navegador. A consulta vai direto do seu navegador para esses serviços.</li><li><strong>Páginas do Claude, ChatGPT e Grok</strong>: um script local procura no texto visível da página frases de &quot;limite atingido&quot; e percebe quando você aperta Enter para enviar um prompt (Claude/ChatGPT). Em gemini.google.com e x.com/i/grok, só o Enter agenda uma sincronização; nenhum texto é lido.</li><li><strong>Configuração local</strong>: endereço do app, código de pareamento e último status de cotas, guardados no armazenamento local do navegador (<code>chrome.storage.local</code>).</li></ul>
+<h2>O que é enviado, e para onde</h2>
+<p>Somente números de cota (percentuais, quantidades restantes, tempo de espera, contagem de turnos e o fato de um limite ter sido atingido) são enviados ao <strong>app physis Sentinel do próprio usuário</strong>, em um destino travado no código:</p>
+<ul><li><code>http://127.0.0.1</code> ou <code>http://localhost</code> (o seu próprio computador), ou</li><li><code><a href="https://digitalphysis.com">https://digitalphysis.com</a></code> e subdomínios.</li></ul>
+<p>Qualquer outro endereço é recusado pela extensão. O código de pareamento vai apenas nesse destino, como cabeçalho de autenticação do seu app.</p>
+<h2>O que a extensão nunca faz</h2>
+<ul><li><strong>Não lê nem envia cookies.</strong> A extensão não tem a permissão de cookies. Sua sessão do Grok/Claude é usada pelo navegador, direto com esses serviços, e nunca sai do navegador pela extensão.</li><li><strong>Não envia texto de páginas nem de conversas.</strong> A detecção de limite acontece localmente; só o fato &quot;limite atingido neste serviço&quot; é enviado ao seu app.</li><li><strong>Não coleta dados pessoais</strong>, localização, histórico de navegação, dados de saúde ou financeiros.</li><li><strong>Não usa analytics, anúncios nem rastreadores</strong>, e não vende nem compartilha dados com terceiros.</li><li><strong>Não executa código remoto.</strong> Todo o código está no pacote da extensão.</li></ul>
+<h2>Pareamento</h2>
+<p>Não existe token embutido na extensão. O código de pareamento é gerado pelo seu app local, fica guardado só neste navegador, nunca é exibido de novo na tela e pode ser apagado a qualquer momento no botão &quot;Desparear&quot; do popup. Desinstalar a extensão apaga também esse armazenamento local.</p>
+<h2>Serviços de terceiros</h2>
+<p>Grok (xAI), Claude (Anthropic), ChatGPT (OpenAI) e Gemini (Google) são serviços de terceiros com políticas próprias. A extensão apenas consulta, na sua conta logada, as informações de cota que esses serviços já mostram para você. O physis Sentinel não é afiliado a essas empresas.</p>
+<h2>Contato</h2>
+<p>Dúvidas sobre esta política: pelo site <a href="https://digitalphysis.com">https://digitalphysis.com</a>.</p>
+<h2>Mudanças</h2>
+<p>Se esta política mudar, a nova versão será publicada nesta mesma página com a data de atualização. Mudanças que ampliem o acesso a dados só valem para versões futuras da extensão, descritas na listagem da Chrome Web Store.</p>
+</body>
+</html>
