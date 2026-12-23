@@ -167,6 +167,17 @@ h1{font-weight:900}h2{font-weight:800}.group-title{font-weight:800}
 .founder-card>div{min-width:0;position:static}
 @media(min-width:760px){.founder-card{grid-template-columns:240px minmax(0,1fr)}.founder-card img.founder-photo{width:240px}}
 </style>
+
+<style>
+/* setas-roadmap-23dez: trilhas do portfolio */
+.products.roadmap{gap:34px}
+.products.roadmap .product{position:relative}
+.roadmap-arrow{position:absolute;z-index:2;left:50%;bottom:-31px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:var(--gold);background:#000948;border:1px solid rgba(251,195,88,.68);box-shadow:0 6px 18px rgba(0,0,0,.35);font-family:var(--titulo);font-size:18px;font-weight:900;line-height:1;pointer-events:none;transform:translateX(-50%) rotate(90deg)}
+@media(min-width:760px){
+ .roadmap-arrow{left:auto;right:-31px;bottom:auto;top:50%;transform:translateY(-50%)}
+ .roadmap-arrow.turn{left:50%;right:auto;bottom:-31px;top:auto;transform:translateX(-50%) rotate(90deg)}
+}
+</style>
 </head>
 <body>
 <header>
@@ -257,11 +268,11 @@ h1{font-weight:900}h2{font-weight:800}.group-title{font-weight:800}
 
       <div class="group">
         <h3 class="group-title">Do processo à decisão</h3>
-        <div class="products">
-          <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Rec</span></h3><p>Apoio em reuniões e no que vem depois delas, com mapa mental associado.</p></article>
-          <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Mind</span></h3><p>Mapa mental com anexos e conexão com as fontes de conhecimento do trabalho.</p></article>
-          <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Map</span></h3><p>Mapeamento de processos em BPMN.</p></article>
-          <article class="product"><span class="status">Pronto</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Consultoria</span></h3><p>Melhoria contínua para levar evolução natural ao negócio.</p><a href="https://digitalphysis.com/consultoria/">Conhecer a Consultoria</a></article>
+        <div class="products roadmap">
+          <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Rec</span></h3><p>Apoio em reuniões e no que vem depois delas, com mapa mental associado.</p><span class="roadmap-arrow" aria-hidden="true">→</span></article>
+          <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Mind</span></h3><p>Mapa mental com anexos e conexão com as fontes de conhecimento do trabalho.</p><span class="roadmap-arrow" aria-hidden="true">→</span></article>
+          <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Map</span></h3><p>Mapeamento de processos em BPMN.</p><span class="roadmap-arrow turn" aria-hidden="true">→</span></article>
+          <article class="product"><span class="status">Pronto</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Consultoria</span></h3><p>Melhoria contínua para levar evolução natural ao negócio.</p><a href="https://digitalphysis.com/consultoria/">Conhecer a Consultoria</a><span class="roadmap-arrow" aria-hidden="true">→</span></article>
           <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Takt</span></h3><p>Capacidade operacional e dimensionamento de equipes.</p></article>
         </div>
       </div>
