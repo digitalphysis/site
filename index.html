@@ -158,6 +158,15 @@ h1{font-weight:900}h2{font-weight:800}.group-title{font-weight:800}
 @media(prefers-reduced-motion:reduce){.vsl-playbig:before{animation:none}}
 .vsl-stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#00021f;z-index:4}
 </style>
+
+<style>
+/* correcao 23/12: marca physis. Produto dourado + fundador sem sobreposicao */
+.produto-nome{color:var(--gold)}
+.founder-card{grid-template-columns:minmax(0,1fr)}
+.founder-card img.founder-photo{position:static;width:min(240px,80%);height:auto;aspect-ratio:479/604;object-fit:cover;margin:0 auto;display:block}
+.founder-card>div{min-width:0;position:static}
+@media(min-width:760px){.founder-card{grid-template-columns:240px minmax(0,1fr)}.founder-card img.founder-photo{width:240px}}
+</style>
 </head>
 <body>
 <header>
@@ -235,25 +244,25 @@ h1{font-weight:900}h2{font-weight:800}.group-title{font-weight:800}
       <div class="group">
         <h3 class="group-title">Da ideia à execução</h3>
         <div class="products">
-          <article class="product"><span class="status">Pronto</span><h3>physis Portal</h3><p>Sites e landing pages que levam evolução ao seu negócio.</p><a href="https://digitalphysis.com/portal/">Conhecer o Portal</a></article>
-          <article class="product"><span class="status">Pronto</span><h3>physis FullSave</h3><p>Assessor de compras para encontrar o menor custo final, com frete e prazo.</p><a href="https://digitalphysis.com/fullsave/">Conhecer o FullSave</a><a href="https://fullsave.digitalphysis.com/">Abrir o app</a></article>
-          <article class="product"><span class="status soon">Em breve</span><h3>physis Affiliate</h3><p>Painel da esteira de achadinhos e afiliados em finalização.</p></article>
-          <article class="product"><span class="status soon">Em breve · 11/01/2027</span><h3>physis Sinapse</h3><p>IAs de diferentes plataformas conversando entre si, cada uma com um papel no projeto.</p></article>
-          <article class="product building"><span class="status build">Em construção</span><h3>physis Flow</h3><p>Fluxo para organizar ideias e analisar a viabilidade antes da execução.</p></article>
-          <article class="product"><span class="status">Pronto</span><h3>physis Sentinel</h3><p>Acompanhamento do uso de IA e apoio para escolher a ferramenta certa, sincronizado com a physis Sinapse.</p><a href="https://digitalphysis.com/sentinel/">Conhecer o Sentinel</a></article>
-          <article class="product building"><span class="status build">Em construção</span><h3>physis Clean</h3><p>Cuidado e limpeza profunda do computador, a partir de uma necessidade real de uso.</p></article>
-          <article class="product building"><span class="status build">Em construção</span><h3>physis IG</h3><p>Análise de Instagram em estágio inicial.</p></article>
+          <article class="product"><span class="status">Pronto</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Portal</span></h3><p>Sites e landing pages que levam evolução ao seu negócio.</p><a href="https://digitalphysis.com/portal/">Conhecer o Portal</a></article>
+          <article class="product"><span class="status">Pronto</span><h3>physis<span class="dot">.</span> <span class="produto-nome">FullSave</span></h3><p>Assessor de compras para encontrar o menor custo final, com frete e prazo.</p><a href="https://digitalphysis.com/fullsave/">Conhecer o FullSave</a><a href="https://fullsave.digitalphysis.com/">Abrir o app</a></article>
+          <article class="product"><span class="status soon">Em breve</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Affiliate</span></h3><p>Painel da esteira de achadinhos e afiliados em finalização.</p></article>
+          <article class="product"><span class="status soon">Em breve · 11/01/2027</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Sinapse</span></h3><p>IAs de diferentes plataformas conversando entre si, cada uma com um papel no projeto.</p></article>
+          <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Flow</span></h3><p>Fluxo para organizar ideias e analisar a viabilidade antes da execução.</p></article>
+          <article class="product"><span class="status">Pronto</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Sentinel</span></h3><p>Acompanhamento do uso de IA e apoio para escolher a ferramenta certa, sincronizado com a physis Sinapse.</p><a href="https://digitalphysis.com/sentinel/">Conhecer o Sentinel</a></article>
+          <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Clean</span></h3><p>Cuidado e limpeza profunda do computador, a partir de uma necessidade real de uso.</p></article>
+          <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">IG</span></h3><p>Análise de Instagram em estágio inicial.</p></article>
         </div>
       </div>
 
       <div class="group">
         <h3 class="group-title">Do processo à decisão</h3>
         <div class="products">
-          <article class="product building"><span class="status build">Em construção</span><h3>physis Rec</h3><p>Apoio em reuniões e no que vem depois delas, com mapa mental associado.</p></article>
-          <article class="product building"><span class="status build">Em construção</span><h3>physis Mind</h3><p>Mapa mental com anexos e conexão com as fontes de conhecimento do trabalho.</p></article>
-          <article class="product building"><span class="status build">Em construção</span><h3>physis Map</h3><p>Mapeamento de processos em BPMN.</p></article>
-          <article class="product"><span class="status">Pronto</span><h3>physis Consultoria</h3><p>Melhoria contínua para levar evolução natural ao negócio.</p><a href="https://digitalphysis.com/consultoria/">Conhecer a Consultoria</a></article>
-          <article class="product building"><span class="status build">Em construção</span><h3>physis Takt</h3><p>Capacidade operacional e dimensionamento de equipes.</p></article>
+          <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Rec</span></h3><p>Apoio em reuniões e no que vem depois delas, com mapa mental associado.</p></article>
+          <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Mind</span></h3><p>Mapa mental com anexos e conexão com as fontes de conhecimento do trabalho.</p></article>
+          <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Map</span></h3><p>Mapeamento de processos em BPMN.</p></article>
+          <article class="product"><span class="status">Pronto</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Consultoria</span></h3><p>Melhoria contínua para levar evolução natural ao negócio.</p><a href="https://digitalphysis.com/consultoria/">Conhecer a Consultoria</a></article>
+          <article class="product building"><span class="status build">Em construção</span><h3>physis<span class="dot">.</span> <span class="produto-nome">Takt</span></h3><p>Capacidade operacional e dimensionamento de equipes.</p></article>
         </div>
       </div>
     </div>
