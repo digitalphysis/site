@@ -327,12 +327,21 @@ footer{background:#00020F;border-top:1px solid rgba(255,255,255,.08)}
 .whatsapp-float svg{width:30px;height:30px;display:block;fill:currentColor}
 .whatsapp-float:focus-visible{outline:3px solid #fbc358;outline-offset:3px}
 </style>
+
+<style>
+/* wordmark Baloo 2 (25/12/2026): imagem substitui o texto Montserrat da marca */
+.nav-logo .brand-txt{display:inline-flex;align-items:center;gap:.38em}
+.nav-logo img.wm{height:1.1em;width:auto;border-radius:0;border:0;box-shadow:none}
+.foot-brand{display:flex;align-items:center;gap:14px}
+.foot-brand img.sym{height:72px;width:72px;border-radius:50%}
+.foot-brand img.wm{height:34px;width:auto}
+</style>
 </head>
 <body>
 
 <div class="topo">
   <div class="wrap nav">
-    <a class="nav-logo" href="#inicio" aria-label="physis Consultoria, voltar ao início"><img src="assets/physis-simbolo-circulo-navy.svg" alt="" width="2475" height="2475"><span>physis<span class="brand-dot">.</span> <span class="consultoria">Consultoria</span></span></a>
+    <a class="nav-logo" href="#inicio" aria-label="physis Consultoria, voltar ao início"><img src="assets/physis-simbolo-circulo-navy.svg" alt="" width="2475" height="2475"><span class="brand-txt"><img class="wm" src="/assets/physis-wordmark-baloo2-branco.svg" alt="physis."> <span class="consultoria">Consultoria</span></span></a>
   </div>
 </div>
 
@@ -574,7 +583,7 @@ footer{background:#00020F;border-top:1px solid rgba(255,255,255,.08)}
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <img src="assets/physis-logo-branco-2026.svg" alt="physis" width="2475" height="2475" loading="lazy">
+        <div class="foot-brand"><img class="sym" src="assets/physis-simbolo-circulo-navy.svg" alt=""><img class="wm" src="/assets/physis-wordmark-baloo2-branco.svg" alt="physis."></div>
         <p style="margin-top:8px">physis, a evolução natural do negócio.</p>
         <p>São Paulo, SP</p>
       </div>

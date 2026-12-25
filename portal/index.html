@@ -423,6 +423,15 @@
 .whatsapp-float svg{width:30px;height:30px;display:block;fill:currentColor}
 .whatsapp-float:focus-visible{outline:3px solid #fbc358;outline-offset:3px}
 </style>
+
+<style>
+/* wordmark Baloo 2 (25/12/2026): imagem substitui o texto Montserrat da marca */
+.brand-name{display:inline-flex;align-items:center;gap:.38em}
+.brand-name .wm{height:1.12em;width:auto;display:block;border:0;border-radius:0;box-shadow:none;flex:none}
+.footer-brand .foot-line{display:flex;align-items:center;gap:.38em}
+.footer-brand .wm{height:21px;width:auto;border:0;border-radius:0;box-shadow:none;flex:none}
+.footer-brand .portal{font-family:"Montserrat",sans-serif;font-weight:800;font-size:19px;color:var(--gold)}
+</style>
 </head>
 <body>
 <div class="bg-fill" aria-hidden="true"></div>
@@ -466,7 +475,7 @@
     <a class="brand" href="#inicio" aria-label="physis Portal, voltar ao início">
       <img src="assets/physis-avatar-navy-2026.svg" alt="Logo da physis" width="48" height="48" />
       <span>
-        <span class="brand-name">physis<span class="brand-dot">.</span> <span class="portal">Portal</span></span>
+        <span class="brand-name"><img class="wm" src="/assets/physis-wordmark-baloo2-branco.svg" alt="physis."> <span class="portal">Portal</span></span>
         <span class="brand-sub">Sites e landing pages</span>
       </span>
     </a>
@@ -768,7 +777,7 @@
     <div class="footer-brand">
       <img src="assets/physis-avatar-navy-2026.svg" alt="Logo da physis" width="46" height="46" loading="lazy" />
       <div>
-        <strong>physis Portal</strong>
+        <span class="foot-line"><img class="wm" src="/assets/physis-wordmark-baloo2-branco.svg" alt="physis."> <span class="portal">Portal</span></span>
         <span>Sites e landing pages que levam evolução ao seu negócio</span>
       </div>
     </div>
