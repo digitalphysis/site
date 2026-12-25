@@ -335,13 +335,18 @@ footer{background:#00020F;border-top:1px solid rgba(255,255,255,.08)}
 .foot-brand{display:flex;align-items:center;gap:14px}
 .foot-brand img.sym{height:72px;width:72px;border-radius:50%}
 .foot-brand img.wm{height:48px;width:auto}
+/* lockup oficial do produto (25/12/2026): simbolo + wordmark + nome do produto na Baloo 2 calibrada */
+.nav-logo img.lockup{height:60px;width:auto;border:0;border-radius:0;box-shadow:none}
+@media (min-width:900px){.nav-logo img.lockup{height:76px}}
+@media (max-width:640px){.nav-logo img.lockup{height:30px;width:auto;border:0;border-radius:0;box-shadow:none}}
+.foot-brand img.lockup{height:auto;max-height:46px;width:auto;max-width:100%}
 </style>
 </head>
 <body>
 
 <div class="topo">
   <div class="wrap nav">
-    <a class="nav-logo" href="#inicio" aria-label="physis Consultoria, voltar ao início"><img src="assets/physis-simbolo-circulo-navy.svg" alt="" width="2475" height="2475"><span class="brand-txt"><img class="wm" src="/assets/physis-wordmark-baloo2-branco.svg" alt="physis."> <span class="consultoria">Consultoria</span></span></a>
+    <a class="nav-logo" href="#inicio" aria-label="physis Consultoria, voltar ao início"><img class="lockup" src="/assets/physis-lockup-consultoria-branco.svg" alt="physis. Consultoria"></a>
   </div>
 </div>
 
@@ -583,7 +588,7 @@ footer{background:#00020F;border-top:1px solid rgba(255,255,255,.08)}
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <div class="foot-brand"><img class="sym" src="assets/physis-simbolo-circulo-navy.svg" alt=""><img class="wm" src="/assets/physis-wordmark-baloo2-branco.svg" alt="physis."></div>
+        <div class="foot-brand"><img class="lockup" src="/assets/physis-lockup-consultoria-branco.svg" alt="physis. Consultoria"></div>
         <p style="margin-top:8px">physis, a evolução natural do negócio</p>
         <p>São Paulo, SP</p>
       </div>
