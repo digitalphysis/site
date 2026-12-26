@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-25T09:50:18-03:00",
+  "atualizado_em": "2026-12-25T22:50:02-03:00",
   "nicho": "castor",
-  "total_lotes_publicados": 33,
+  "total_lotes_publicados": 34,
   "lotes": [
     4,
     5,
@@ -35,11 +35,108 @@
     38,
     39,
     40,
-    41
+    41,
+    42
   ],
-  "total_itens_brutos": 231,
-  "total_unicos": 185,
+  "total_itens_brutos": 239,
+  "total_unicos": 189,
   "produtos": [
+    {
+      "lote_id": 42,
+      "publicado_em": "2026-12-25T22:49:58",
+      "item_id": "27823179319",
+      "nome": "Kit 7Pcs Jogo De Brocas Hexagonais Cruzadas De 3-12mm De 4 Bordas Para De Porcelanato De Concreto Vidro-Preto/Laranja",
+      "preco": 39.99,
+      "link_afiliado": "https://s.shopee.com.br/7KzbqLtrt3",
+      "imagem_url": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqwndbeyj9k2f",
+      "link_produto": "https://shopee.com.br/product/1432047236/27823179319",
+      "primeira_publicacao": "2026-11-30T12:59:28",
+      "codigo": "C022"
+    },
+    {
+      "lote_id": 42,
+      "publicado_em": "2026-12-25T22:49:58",
+      "item_id": "12655339366",
+      "nome": "Pino Pendurador Suporte para Espelho Adnet Parafuso/bucha",
+      "preco": 10.9,
+      "link_afiliado": "https://s.shopee.com.br/3LTT50961B",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdab233gzlma2a",
+      "link_produto": "https://shopee.com.br/product/599271358/12655339366",
+      "primeira_publicacao": "2026-12-25T22:49:58",
+      "codigo": "C186"
+    },
+    {
+      "lote_id": 42,
+      "publicado_em": "2026-12-25T22:49:58",
+      "item_id": "21498314242",
+      "nome": "8/12/16 Linhas Nível a Laser Ajustável com Medição de Nível 360° e Medição de Linha com Auto-Nivelamento",
+      "preco": 144.99,
+      "link_afiliado": "https://s.shopee.com.br/9KkgE1mK5x",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lz-msxrsvoq639ha8",
+      "link_produto": "https://shopee.com.br/product/1456601816/21498314242",
+      "primeira_publicacao": "2026-11-29T22:01:38",
+      "codigo": "C003"
+    },
+    {
+      "lote_id": 42,
+      "publicado_em": "2026-12-25T22:49:58",
+      "item_id": "52768536168",
+      "nome": "Parafusadeira e Furadeira a Bateria 12V 25Nm WF 12K3.2 com Maleta e Acessórios WAP",
+      "preco": 129.9,
+      "link_afiliado": "https://s.shopee.com.br/907ppPnSFT",
+      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-82582-mto6hokrg4xv56",
+      "link_produto": "https://shopee.com.br/product/939446263/52768536168",
+      "primeira_publicacao": "2026-11-29T22:01:38",
+      "codigo": "C001"
+    },
+    {
+      "lote_id": 42,
+      "publicado_em": "2026-12-25T22:49:58",
+      "item_id": "58257139840",
+      "nome": "Compressor de Ar Portátil 4 em 1 Sem Fio + Auxiliar de Partida + Power Bank + Lanterna LED Carro Moto",
+      "preco": 179.99,
+      "link_afiliado": "https://s.shopee.com.br/1qefIFEsJm",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820le-mlz1bgcccop350",
+      "link_produto": "https://shopee.com.br/product/1177319319/58257139840",
+      "primeira_publicacao": "2026-12-25T22:49:58",
+      "codigo": "C187"
+    },
+    {
+      "lote_id": 42,
+      "publicado_em": "2026-12-25T22:49:58",
+      "item_id": "58206007853",
+      "nome": "New Star Sensor de Movimento para lâmpada Soquete E27 c sensor de presença Bivolt 110V~220V Max 60W",
+      "preco": 17.95,
+      "link_afiliado": "https://s.shopee.com.br/2LavtACyIx",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820m9-moxkw2r0nb4301",
+      "link_produto": "https://shopee.com.br/product/1754908140/58206007853",
+      "primeira_publicacao": "2026-12-25T22:49:58",
+      "codigo": "C188"
+    },
+    {
+      "lote_id": 42,
+      "publicado_em": "2026-12-25T22:49:58",
+      "item_id": "58209577597",
+      "nome": "Kit de Ferramentas 37-216 Peças profissional jogo chave combinada soquetes e catraca grande",
+      "preco": 165.98,
+      "link_afiliado": "https://s.shopee.com.br/9ARG1irMDa",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820ld-mnxxk32ywjcw27",
+      "link_produto": "https://shopee.com.br/product/1121459942/58209577597",
+      "primeira_publicacao": "2026-12-25T22:49:58",
+      "codigo": "C189"
+    },
+    {
+      "lote_id": 42,
+      "publicado_em": "2026-12-25T22:49:58",
+      "item_id": "22899656996",
+      "nome": "Escada Alumínio 4 ou 3 Degraus MOR Dobrável Doméstica Modelo Tesoura 120kg Resistente Reforçada Aço",
+      "preco": 129.99,
+      "link_afiliado": "https://s.shopee.com.br/5LEXSg5TAP",
+      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lj-mqq4yf1jffnkf1",
+      "link_produto": "https://shopee.com.br/product/1419474325/22899656996",
+      "primeira_publicacao": "2026-12-02T08:14:33",
+      "codigo": "C050"
+    },
     {
       "lote_id": 41,
       "publicado_em": "2026-12-25T09:50:16",
@@ -1327,18 +1424,6 @@
     {
       "lote_id": 22,
       "publicado_em": "2026-12-09T06:17:09",
-      "item_id": "52768536168",
-      "nome": "Parafusadeira e Furadeira a Bateria 12V 25Nm WF 12K3.2 com Maleta e Acessórios WAP",
-      "preco": 129.9,
-      "link_afiliado": "https://s.shopee.com.br/1qeEj2lNlK",
-      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-82582-mto6hokrg4xv56",
-      "link_produto": "https://shopee.com.br/product/939446263/52768536168",
-      "primeira_publicacao": "2026-11-29T22:01:38",
-      "codigo": "C001"
-    },
-    {
-      "lote_id": 22,
-      "publicado_em": "2026-12-09T06:17:09",
       "item_id": "23794155627",
       "nome": "Extensão Filtro De Linha Segurança 5 Tomadas 4 Usb E Usb C  yaya.br",
       "preco": 31.99,
@@ -1795,18 +1880,6 @@
     {
       "lote_id": 14,
       "publicado_em": "2026-12-02T08:14:33",
-      "item_id": "22899656996",
-      "nome": "Escada Alumínio 4 ou 3 Degraus MOR Dobrável Doméstica Modelo Tesoura 120kg Resistente Reforçada Aço",
-      "preco": 145.99,
-      "link_afiliado": "https://s.shopee.com.br/4qHf8IcqIo",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lj-mqq4yf1jffnkf1",
-      "link_produto": "https://shopee.com.br/product/1419474325/22899656996",
-      "primeira_publicacao": "2026-12-02T08:14:33",
-      "codigo": "C050"
-    },
-    {
-      "lote_id": 14,
-      "publicado_em": "2026-12-02T08:14:33",
       "item_id": "58266565437",
       "nome": "Extensão Elétrica Com Cabo 3 Tomadas Régua 3 USB 1 tipo-c",
       "preco": 44.9,
@@ -2083,18 +2156,6 @@
     {
       "lote_id": 8,
       "publicado_em": "2026-11-30T12:59:28",
-      "item_id": "27823179319",
-      "nome": "Kit 7Pcs Jogo De Brocas Hexagonais Cruzadas De 3-12mm De 4 Bordas Para De Porcelanato De Concreto Vidro-Preto/Laranja",
-      "preco": 36.99,
-      "link_afiliado": "https://s.shopee.com.br/5VXJ6JSiys",
-      "imagem_url": "https://cf.shopee.com.br/file/sg-11134201-7ra2i-m4u62fi72aon94",
-      "link_produto": "https://shopee.com.br/product/1432047236/27823179319",
-      "primeira_publicacao": "2026-11-30T12:59:28",
-      "codigo": "C022"
-    },
-    {
-      "lote_id": 8,
-      "publicado_em": "2026-11-30T12:59:28",
       "item_id": "58270522814",
       "nome": "46 Peças Verde Kit Chaves Jogo Catraca Reversível Soquetes Maleta",
       "preco": 26.8,
@@ -2235,18 +2296,6 @@
       "link_produto": "https://shopee.com.br/product/1747373994/23399496219",
       "primeira_publicacao": "2026-11-29T23:05:04",
       "codigo": "C008"
-    },
-    {
-      "lote_id": 4,
-      "publicado_em": "2026-11-29T22:01:38",
-      "item_id": "21498314242",
-      "nome": "8/12/16 Linhas Nível a Laser Ajustável com Medição de Nível 360° e Medição de Linha com Auto-Nivelamento",
-      "preco": 163.98,
-      "link_afiliado": "https://s.shopee.com.br/9pgHHeulFH",
-      "imagem_url": "https://cf.shopee.com.br/file/br-11134207-820lz-msxrsvoq639ha8",
-      "link_produto": "https://shopee.com.br/product/1456601816/21498314242",
-      "primeira_publicacao": "2026-11-29T22:01:38",
-      "codigo": "C003"
     },
     {
       "lote_id": 4,
